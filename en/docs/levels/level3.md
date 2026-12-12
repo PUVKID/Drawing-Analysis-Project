@@ -6,6 +6,11 @@
 
 # Drawing Analysis · Level 3 — Practitioner
 
-Use a non-identifying test drawing. Check the detected objects, then compare the conversation with the exported PDF.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Use a non-identifying test drawing.**
+
+Check the detected objects, then compare the conversation with the exported PDF.
 
 [Full project guide](../../README.md) · [Korean level 3](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)

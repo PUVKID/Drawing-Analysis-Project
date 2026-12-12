@@ -19,13 +19,15 @@
 YOLO 탐지 결과를 GPT 대화와 그림 분석 PDF로 연결합니다.
 
 <!-- reading-levels17:start -->
+
 | 읽기 수준 | 안내 내용 |
-| --- | --- |
-| [LEVEL 1 - Beginner](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | 낯선 용어를 풀고 입력부터 결과까지 구체적인 예로 읽기 |
-| [LEVEL 2 - Explorer](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | 핵심 개념과 처리 흐름의 관계 이해 |
-| [LEVEL 3 - Practitioner](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | 실험·사용 절차와 결과 해석 따라가기 |
-| [LEVEL 4 - Advanced](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | 코드 구조·설정·설계 선택과 제약 검토 |
-| [LEVEL 5 - Expert](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | 논문·프로토콜·분모·누수·미검증 범위 대조 |
+| :--- | :--- |
+| **[LEVEL 1 - Beginner](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)** | 낯선 용어를 풀고 입력부터 결과까지 구체적인 예로 읽기 |
+| **[LEVEL 2 - Explorer](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)** | 핵심 개념과 처리 흐름의 관계 이해 |
+| **[LEVEL 3 - Practitioner](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)** | 실험·사용 절차와 결과 해석 따라가기 |
+| **[LEVEL 4 - Advanced](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 코드 구조·설정·설계 선택과 제약 검토 |
+| **[LEVEL 5 - Expert](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 논문·프로토콜·분모·누수·미검증 범위 대조 |
+
 <!-- reading-levels17:end -->
 
 분야: 컴퓨터 비전·자연어 처리 › 검출·언어 모델 연결 › 그림 탐지 요약→대화·PDF
@@ -39,6 +41,8 @@ YOLO 탐지 결과를 GPT 대화와 그림 분석 PDF로 연결합니다.
 [핵심 구성](#input-processing-output)
 
 <a id="-주요-개발-내용"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 구현 요약
 
@@ -56,41 +60,49 @@ YOLO 그림 탐지, 텍스트 질문, PDF 기록을 연결하는 기본 앱입�
 
 <a id="-입력처리출력"></a>
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 입력·처리·출력
 
 | 구분 | 내용 |
-| --- | --- |
-| 문제 | 그림의 탐지 결과를 텍스트 대화와 보고서에 연결합니다. |
-| 입력 | 그림 이미지·사용자 텍스트 |
-| 처리 | YOLO 탐지 여부 요약을 GPT-4o-mini 텍스트 요청에 연결 |
-| 출력 | 대화 메시지·입력 그림을 담은 PDF |
+| :---: | :--- |
+| **문제** | 그림의 탐지 결과를 텍스트 대화와 보고서에 연결합니다. |
+| **입력** | 그림 이미지·사용자 텍스트 |
+| **처리** | YOLO 탐지 여부 요약을 GPT-4o-mini 텍스트 요청에 연결 |
+| **출력** | 대화 메시지·입력 그림을 담은 PDF |
 
 ---
 
 <a id="️-차수별-프로젝트-안내"></a>
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 전체 차수
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
-| --- | --- | --- |
-| [기본](docs/versions/stage-1.md) | 그림 탐지·텍스트 대화·PDF와 데이터 생성·학습 보조를 연결한 기본 구성입니다. | [폴더](docs)<br>[전체 비교](docs/VERSIONS.md) |
+| :---: | :--- | :---: |
+| **[기본](docs/versions/stage-1.md)** | 그림 탐지·텍스트 대화·PDF와 데이터 생성·학습 보조를 연결한 기본 구성입니다. | [폴더](docs)<br>[전체 비교](docs/VERSIONS.md) |
 
 <a name="introduction"></a>
 
 <a id="-프로젝트-소개"></a>
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 연구 방법
 
-YOLO 추론, 언어 모델 메시지 생성, PDF 출력을 하나의 Gradio 화면에서 연결합니다. 별도 스크립트에는 그림 데이터 준비와 YOLO 학습, JSONL 변환 및 미세조정 작업이 담겨 있습니다.
+**YOLO 추론, 언어 모델 메시지 생성, PDF 출력을 하나의 Gradio 화면에서 연결합니다.**
+
+별도 스크립트에는 그림 데이터 준비와 YOLO 학습, JSONL 변환 및 미세조정 작업이 담겨 있습니다.
 
 | 기능 | 구현 내용 |
-| --- | --- |
-| 그림 입력 | Gradio 이미지 입력을 임시 이미지로 저장 |
-| 객체 탐지 | 학습된 YOLO 가중치로 추론하고 탐지 유무 확인 |
-| 메시지 생성 | 탐지 성공·실패 요약을 바탕으로 대화형 메시지 요청 |
-| PDF 생성 | 분석 시각·요약·메시지·입력 그림을 리포트로 구성 |
-| 데이터 준비 | 그림 생성, 패치 분할, 학습 라벨 구성 스크립트 |
-| 학습 도구 | YOLO 학습과 JSONL·미세조정 보조 코드 |
+| :---: | :--- |
+| **그림 입력** | Gradio 이미지 입력을 임시 이미지로 저장 |
+| **객체 탐지** | 학습된 YOLO 가중치로 추론하고 탐지 유무 확인 |
+| **메시지 생성** | 탐지 성공·실패 요약을 바탕으로 대화형 메시지 요청 |
+| **PDF 생성** | 분석 시각·요약·메시지·입력 그림을 리포트로 구성 |
+| **데이터 준비** | 그림 생성, 패치 분할, 학습 라벨 구성 스크립트 |
+| **학습 도구** | YOLO 학습과 JSONL·미세조정 보조 코드 |
 
 ```mermaid
 flowchart LR
@@ -106,6 +118,8 @@ flowchart LR
 <a name="repository-structure"></a>
 
 <a id="-저장소-구성"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 저장소 구성
 
@@ -145,6 +159,8 @@ flowchart LR
 
 <a id="-주요-기술과-처리-흐름"></a>
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 주요 기술과 처리 흐름
 
 `app.py`는 OpenCV로 입력을 저장하고 Ultralytics YOLO를 호출합니다. 추론 설정은 `conf=0.05`, `imgsz=640`입니다. 언어 모델에는 탐지 성공·실패와 분석 시각을 담은 텍스트 요약을 전달합니다. 이 경로에서 원본 그림 자체나 상세 객체 좌표가 언어 모델로 전달되는 것은 아닙니다.
@@ -158,6 +174,8 @@ flowchart LR
 <a name="quick-start"></a>
 
 <a id="-빠른-시작"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 빠른 시작
 
@@ -183,15 +201,17 @@ python -m venv .venv
 
 <a id="-데이터-구성과-실험-설정"></a>
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 데이터 구성과 실험 설정
 
 | 항목 | 확인할 내용 |
-| --- | --- |
-| 그림 입력 | 앱에 넣을 이미지와 읽기·저장 경로 |
-| YOLO 가중치 | 해당 그림 객체로 학습된 모델 파일 |
-| 리포트 | `result/report.pdf` 경로에 생성하도록 구성 |
-| 예시 학습 클래스 | `train_yolo_pipeline.py`의 `door`, `roof`, `tree` |
-| 예시 학습 설정 | 30 epochs, 이미지 640, batch 8 |
+| :---: | :--- |
+| **그림 입력** | 앱에 넣을 이미지와 읽기·저장 경로 |
+| **YOLO 가중치** | 해당 그림 객체로 학습된 모델 파일 |
+| **리포트** | `result/report.pdf` 경로에 생성하도록 구성 |
+| **예시 학습 클래스** | `train_yolo_pipeline.py`의 `door`, `roof`, `tree` |
+| **예시 학습 설정** | 30 epochs, 이미지 640, batch 8 |
 
 `train_yolo_pipeline.py`는 고정 위치의 예시 라벨을 생성하고 학습·검증에 같은 이미지 폴더를 지정합니다. 이 구성의 검증 수치는 학습 자료에 대한 적합도를 나타내며, 일반화 성능 평가에는 별도의 정답 라벨과 독립 시험 자료가 필요합니다.
 
@@ -202,7 +222,7 @@ python -m venv .venv
 ### 함께 보관한 학습 경로
 
 | 파일 | 입력·출력과 설정 |
-| --- | --- |
+| :--- | :--- |
 | <a id="layout18-table-6-row-1"></a> `synthetic_drawings_generator.py` | 33 종 도형을 한 이미지에 조합하고, 학습·검증 각각 50,000장과 YOLO 라벨을 생성하도록 설정 |
 | <a id="layout18-table-6-row-2"></a> `yolo_single_object_dataset.py` | 33개 클래스별로 단일 객체 이미지를 학습·검증 각각 10,000장씩 생성하도록 설정 |
 | <a id="layout18-table-6-row-3"></a> `train_yolo_dataset.py` | 이미지 512, batch 16, 50 epoch 단위 목표 값을 30회 설정하는 별도 학습 루프 |
@@ -217,7 +237,9 @@ python -m venv .venv
 
 위 생성 장수는 **코드의 목표 설정**입니다. `train_yolo_dataset.py`는 검증 폴더가 없으면 학습 폴더를 복사하고, `resume_flag`를 계산하지만 `model.train()` 인자로 전달하지 않습니다. 학습 재개 연결은 보완이 필요한 부분입니다.
 
-미세조정 파일들은 JSONL 형식과 SDK·CLI 호출 세대가 서로 다릅니다. 기본 앱 실행과 분리해 보관하며, 최신 서비스 호환성 확인 없이 일괄 실행하지 않습니다. 예시 문장도 실제 응답 자료나 검증된 심리 판정 기준이 아닙니다.
+미세조정 파일들은 JSONL 형식과 SDK·CLI 호출 세대가 서로 다릅니다. 기본 앱 실행과 분리해 보관하며, 최신 서비스 호환성 확인 없이 일괄 실행하지 않습니다.
+
+예시 문장도 실제 응답 자료나 검증된 심리 판정 기준이 아닙니다.
 
 `ask_gpt()`는 입력한 질문 한 건을 보내며 이전 대화 이력이나 그림 분석 결과를 자동으로 이어 붙이지 않습니다.
 
@@ -231,16 +253,18 @@ python -m venv .venv
 
 <a id="️-문제-해결"></a>
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 문제 해결
 
 | 증상 | 확인할 내용 |
-| --- | --- |
+| :--- | :--- |
 | `OPENAI_API_KEY` 오류 | 실행 프로세스가 환경변수를 읽을 수 있는지 확인 |
-| 가중치 파일 오류 | `app.py`에 직접 지정한 모델 경로 |
-| 입력 저장 실패 | `INPUT_DIR` 폴더 존재와 쓰기 권한 |
-| PDF 한글 오류 | 폰트 파일 경로와 FPDF 패키지 구성 |
-| 탐지 결과가 비어 있음 | 입력·모델 클래스·신뢰도 설정을 함께 확인 |
-| API 호출 오류 | 서비스 인증·연결·모델 접근 권한 |
+| **가중치 파일 오류** | `app.py`에 직접 지정한 모델 경로 |
+| **입력 저장 실패** | `INPUT_DIR` 폴더 존재와 쓰기 권한 |
+| **PDF 한글 오류** | 폰트 파일 경로와 FPDF 패키지 구성 |
+| **탐지 결과가 비어 있음** | 입력·모델 클래스·신뢰도 설정을 함께 확인 |
+| **API 호출 오류** | 서비스 인증·연결·모델 접근 권한 |
 
 ---
 
@@ -248,25 +272,35 @@ python -m venv .venv
 
 <a id="-실행-경로"></a>
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 실행 경로
 
-저장소 최상위 폴더에서 실행합니다. 모델·입력·학습 자료의 경로는 해당 폴더를 기준으로 한 상대 경로이며, 필요한 모델과 데이터는 실행 전에 준비합니다.
+**저장소 최상위 폴더에서 실행합니다.**
+
+모델·입력·학습 자료의 경로는 해당 폴더를 기준으로 한 상대 경로이며, 필요한 모델과 데이터는 실행 전에 준비합니다.
 
 <a id="️-자료-폴더와-차수별-변화"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 자료 폴더와 차수별 변화
 
 | 자료 | 자료 폴더 | 설명 · 비교·구성 |
-| --- | --- | --- |
-| 기본 | [자료 폴더](docs) | [내용](docs/versions/stage-1.md)<br>[비교·구성](docs/VERSIONS.md) |
+| :---: | :---: | :---: |
+| **기본** | [자료 폴더](docs) | [내용](docs/versions/stage-1.md)<br>[비교·구성](docs/VERSIONS.md) |
 
 <a id="-기본-앱과-학습-보조의-세부-구성"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 기본 앱과 학습 보조의 세부 구성
 
 <a name="purpose"></a>
 
 <a id="-이-구성에서-하는-일"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 구현 목적
 
@@ -282,21 +316,25 @@ python -m venv .venv
 
 <a id="-주요-기능"></a>
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 기능
 
 | 기능 | 실제 처리 | 확인할 파일 |
-| --- | --- | --- |
-| 그림 분석 | RGB 입력을 BGR로 바꾸어 임시 JPEG로 저장하고 YOLO 추론 | [app.py](app.py)의 `analyze_and_suggest()` |
-| 탐지 요약 | 첫 추론 결과의 검출 상자가 있는지 확인해 성공·실패와 시각 기록 | [app.py](app.py)의 `has_det`, `analysis_summary` |
-| 메시지 생성 | 탐지 여부 요약을 텍스트 요청으로 보내 10~15 문장 코멘트 요청 | [app.py](app.py)의 `client.chat.completions.create()` |
-| PDF 보고서 | 요약·생성 메시지·입력 그림을 A4 보고서에 배치 | [app.py](app.py)의 `build_pdf()` |
-| 별도 질문 | 질문 한 건을 독립된 텍스트 요청으로 전달 | [app.py](app.py)의 `ask_gpt()` |
-| HTTP 진입점 | `/gpt` POST의 `message`를 모델 요청에 전달 | [fastAPI.py](fastAPI.py) |
-| 학습 보조 | 도형 이미지·YOLO 라벨 생성, 학습 및 JSONL·미세조정 요청 준비 | 아래 [학습 경로](#training) |
+| :---: | :--- | :--- |
+| **그림 분석** | RGB 입력을 BGR로 바꾸어 임시 JPEG로 저장하고 YOLO 추론 | [app.py](app.py)의 `analyze_and_suggest()` |
+| **탐지 요약** | 첫 추론 결과의 검출 상자가 있는지 확인해 성공·실패와 시각 기록 | [app.py](app.py)의 `has_det`, `analysis_summary` |
+| **메시지 생성** | 탐지 여부 요약을 텍스트 요청으로 보내 10~15 문장 코멘트 요청 | [app.py](app.py)의 `client.chat.completions.create()` |
+| **PDF 보고서** | 요약·생성 메시지·입력 그림을 A4 보고서에 배치 | [app.py](app.py)의 `build_pdf()` |
+| **별도 질문** | 질문 한 건을 독립된 텍스트 요청으로 전달 | [app.py](app.py)의 `ask_gpt()` |
+| **HTTP 진입점** | `/gpt` POST의 `message`를 모델 요청에 전달 | [fastAPI.py](fastAPI.py) |
+| **학습 보조** | 도형 이미지·YOLO 라벨 생성, 학습 및 JSONL·미세조정 요청 준비 | 아래 [학습 경로](#training) |
 
 <a name="flow"></a>
 
 <a id="-입력--처리--출력"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -313,11 +351,11 @@ flowchart LR
 ```
 
 | 입력 | 처리 | 출력과 의미 |
-| --- | --- | --- |
-| Gradio에 업로드한 그림 | `conf=0.05`, `imgsz=640`으로 YOLO 실행 | 객체 탐지 상자가 하나 이상 있는지에 대한 요약 |
-| 탐지 여부·분석 시각 | `gpt-4o-mini`에 텍스트 요청 | 생성형 모델의 상담형 메시지이며 검증된 심리 판정이 아님 |
-| 요약·메시지·입력 그림 | FPDF로 문서 작성 | `result/report.pdf` |
-| 텍스트 질문 한 건 | 별도의 API 요청 | 해당 질문에 대한 응답 |
+| :--- | :--- | :--- |
+| **Gradio에 업로드한 그림** | `conf=0.05`, `imgsz=640`으로 YOLO 실행 | 객체 탐지 상자가 하나 이상 있는지에 대한 요약 |
+| **탐지 여부·분석 시각** | `gpt-4o-mini`에 텍스트 요청 | 생성형 모델의 상담형 메시지이며 검증된 심리 판정이 아님 |
+| **요약·메시지·입력 그림** | FPDF로 문서 작성 | `result/report.pdf` |
+| **텍스트 질문 한 건** | 별도의 API 요청 | 해당 질문에 대한 응답 |
 
 언어 모델로 전달하는 그림 분석 입력은 탐지 성공·실패를 요약한 텍스트입니다. 이 경로는 그림 바이트나 검출 상자의 상세 좌표를 모델에 보내는 멀티모달 요청이 아닙니다.
 
@@ -326,6 +364,8 @@ flowchart LR
 <a name="files"></a>
 
 <a id="-실제-폴더와-모듈"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실제 폴더와 모듈
 
@@ -346,10 +386,12 @@ flowchart LR
 └── list_finetuning_jops.py
 ```
 
-위 목록은 저장소의 실행·보조 코드입니다. 아래 경로는 앱·학습 코드가 실행할 때 사용하는 입력·출력 위치이므로, 코드가 있다는 사실과 모델·데이터가 준비됐다는 사실을 구분합니다.
+**위 목록은 저장소의 실행·보조 코드입니다.**
+
+아래 경로는 앱·학습 코드가 실행할 때 사용하는 입력·출력 위치이므로, 코드가 있다는 사실과 모델·데이터가 준비됐다는 사실을 구분합니다.
 
 | 실행 시 필요한 위치 | 용도 |
-| --- | --- |
+| :--- | :--- |
 | <a id="layout18-table-11-row-1"></a> `input/` | 업로드 그림을 `temp.jpg`로 저장할 폴더.<br>앱에서 이 폴더를 자동 생성하지 않으므로 미리 준비 |
 | <a id="layout18-table-11-row-2"></a> `result/` | 앱이 생성하는 보고서 폴더 |
 | <a id="layout18-table-11-row-3"></a> `drawing_yolo_run/v8_finetune/weights/last.pt` | 기본 앱이 읽는 YOLO 가중치 |
@@ -359,12 +401,14 @@ flowchart LR
 
 <a id="️-환경과-설정"></a>
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 실행 환경과 설정
 
 기본 앱에는 Python과 `gradio`, `ultralytics`, `opencv-python`, `fpdf2`, `openai`가 필요합니다. 모델 가중치와 한글 폰트도 별도로 준비합니다. 앱과 API·미세조정 보조 코드의 SDK 호출 방식을 구분해 실행 환경을 준비합니다.
 
 | 설정 | 기본 앱에서 읽는 값 | 조정할 곳 |
-| --- | --- | --- |
+| :---: | :--- | :--- |
 | <a id="layout18-table-12-row-1"></a> API 인증 | 프로세스의 `OPENAI_API_KEY` | 본인 실행 환경 |
 | <a id="layout18-table-12-row-2"></a> YOLO 가중치 | `./drawing_yolo_run/v8_finetune/weights/last.pt` | `app.py`의 `YOLO_MODEL_PATH` |
 | <a id="layout18-table-12-row-3"></a> 작업 폴더 | `./` | `app.py`의 `PROJECT_DIR` |
@@ -377,6 +421,8 @@ flowchart LR
 <a name="usage"></a>
 
 <a id="-실행과-사용-방법"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행과 사용 방법
 
@@ -405,10 +451,12 @@ python -m venv .venv
 
 <a id="-함께-보관한-학습-경로-1"></a>
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 함께 보관한 학습 경로
 
 | 경로 | 입력·처리·출력 | 해석할 때 주의할 점 |
-| --- | --- | --- |
+| :---: | :--- | :--- |
 | <a id="layout18-table-13-row-1"></a> [복합 그림 생성](synthetic_drawings_generator.py) | 33 종 도형을 조합해 640 크기 이미지와 YOLO 라벨을 작성.<br>학습·검증 각각 50,000장이 목표 설정 | 코드의 생성 목표이며 확보된 데이터 장수나 완료 기록을 뜻하지 않음 |
 | <a id="layout18-table-13-row-2"></a> [단일 객체 생성](yolo_single_object_dataset.py) | 클래스별 단일 객체를 학습·검증 각각 10,000장씩 생성하도록 구성 | 33개 클래스의 이름·색상·배치 규칙은 생성 코드에서 확인 |
 | <a id="layout18-table-13-row-3"></a> [12개 패치 예시](train_yolo_pipeline.py) | 한 그림을 3×4로 나누고 문·지붕·나무의 고정 예시 상자 라벨을 생성. 30 epoch·640·batch 8 설정 | 실제 객체를 자동 주석한 정답이 아니며 train과 val에 같은 이미지 폴더를 지정 |
@@ -423,6 +471,8 @@ python -m venv .venv
 <a name="results"></a>
 
 <a id="-결과-읽기"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 결과 읽기
 
@@ -442,10 +492,12 @@ python -m venv .venv
 
 <a id="️-알려진-제약과-문제-해결"></a>
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 제약과 문제 해결
 
 | 증상·제약 | 원인과 확인할 지점 |
-| --- | --- |
+| :--- | :--- |
 | <a id="layout18-table-14-row-1"></a> 시작할 때 API 키 오류 | 모듈 초기화 때 `OPENAI_API_KEY`를 읽습니다.<br>실행 프로세스의 환경을 확인 |
 | <a id="layout18-table-14-row-2"></a> 가중치 로드 오류 | 앱에 지정한 `last.pt`의 존재와 YOLO 모델 호환성 확인 |
 | <a id="layout18-table-14-row-3"></a> 그림 저장 실패 | `input/` 폴더와 쓰기 권한 확인.<br>업로드 그림이 없는 호출도 따로 처리하지 않음 |
@@ -458,6 +510,8 @@ python -m venv .venv
 
 
 <a id="-구성과-변경-기록"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 구성과 변경 기록
 

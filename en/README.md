@@ -19,13 +19,15 @@
 This project connects YOLO detections with GPT conversations and drawing-analysis PDFs.
 
 <!-- reading-levels17:start -->
+
 | Reading level | What the guide covers |
-| --- | --- |
-| [LEVEL 1 - Beginner (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | Unfamiliar terms and concrete examples from input to result |
-| [LEVEL 2 - Explorer (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | The relationships between key concepts and processing steps |
-| [LEVEL 3 - Practitioner (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | Experiment and usage procedures, and how to interpret results |
-| [LEVEL 4 - Advanced (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | Code structure, settings, design choices, and constraints |
-| [LEVEL 5 - Expert (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | Papers, protocols, denominators, leakage, and unverified scope |
+| :--- | :--- |
+| **[Level 1 · Beginner](docs/levels/level1.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | Unfamiliar terms and concrete examples from input to result |
+| **[Level 2 · Explorer](docs/levels/level2.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | The relationships between key concepts and processing steps |
+| **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | Experiment and usage procedures, and how to interpret results |
+| **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | Code structure, settings, design choices, and constraints |
+| **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | Papers, protocols, denominators, leakage, and unverified scope |
+
 <!-- reading-levels17:end -->
 
 Field: Computer vision and NLP › Connecting detection with language models › Drawing-detection summary → conversation and PDF
@@ -39,6 +41,8 @@ Field: Computer vision and NLP › Connecting detection with language models ›
 [Core components](#input-processing-output)
 
 <a id="-주요-개발-내용"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Implementation overview
 
@@ -56,41 +60,49 @@ The base app connects YOLO drawing detection, text questions, and PDF records.
 
 <a id="-입력처리출력"></a>
 
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Input, processing, and output
 
 | Component | Description |
-| --- | --- |
-| Problem | Connect drawing detections with text conversation and reports. |
-| Input | A drawing image and user text |
-| Processing | Connect a summary of whether YOLO detected objects to a GPT-4o-mini text request |
-| Output | Conversation messages and a PDF containing the input drawing |
+| :---: | :--- |
+| **Problem** | Connect drawing detections with text conversation and reports. |
+| **Input** | A drawing image and user text |
+| **Processing** | Connect a summary of whether YOLO detected objects to a GPT-4o-mini text request |
+| **Output** | Conversation messages and a PDF containing the input drawing |
 
 ---
 
 <a id="️-차수별-프로젝트-안내"></a>
 
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## All revisions
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
-| --- | --- | --- |
-| [Base version (Korean source)](../docs/versions/stage-1.md) | The base configuration connects drawing detection, text conversation, and PDF output with data-generation and training helpers. | [Folder](../docs)<br>[Full comparison (Korean source)](../docs/VERSIONS.md) |
+| :--- | :--- | :--- |
+| **[Base version (Korean source)](../docs/versions/stage-1.md)** | The base configuration connects drawing detection, text conversation, and PDF output with data-generation and training helpers. | [Folder](../docs)<br>[Full comparison (Korean source)](../docs/VERSIONS.md) |
 
 <a name="introduction"></a>
 
 <a id="-프로젝트-소개"></a>
 
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Research method
 
-One Gradio interface connects YOLO inference, language-model message generation, and PDF output. Separate scripts cover drawing-data preparation, YOLO training, JSONL conversion, and fine-tuning tasks.
+**One Gradio interface connects YOLO inference, language-model message generation, and PDF output.**
+
+Separate scripts cover drawing-data preparation, YOLO training, JSONL conversion, and fine-tuning tasks.
 
 | Feature | Implementation |
-| --- | --- |
-| Drawing input | Save a Gradio image input as a temporary image |
-| Object detection | Run trained YOLO weights and check whether detections exist |
-| Message generation | Request conversational messages from a detection-success/failure summary |
-| PDF generation | Assemble the analysis time, summary, messages, and input drawing into a report |
-| Data preparation | Drawing generation, patch splitting, and training-label scripts |
-| Training tools | YOLO training and JSONL/fine-tuning helper code |
+| :--- | :--- |
+| **Drawing input** | Save a Gradio image input as a temporary image |
+| **Object detection** | Run trained YOLO weights and check whether detections exist |
+| **Message generation** | Request conversational messages from a detection-success/failure summary |
+| **PDF generation** | Assemble the analysis time, summary, messages, and input drawing into a report |
+| **Data preparation** | Drawing generation, patch splitting, and training-label scripts |
+| **Training tools** | YOLO training and JSONL/fine-tuning helper code |
 
 ```mermaid
 flowchart LR
@@ -106,6 +118,8 @@ flowchart LR
 <a name="repository-structure"></a>
 
 <a id="-저장소-구성"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Repository structure
 
@@ -141,9 +155,13 @@ The [Art Therapy Dialogue study](https://github.com/PUVKID/Art-Therapy-Dialogue-
 
 This repository preserves the Python code structure, including data generation, training, fine-tuning, and API entry points.
 
-Both cover the same drawing-analysis flow. Here you can inspect Python executables and training helpers; the dialogue-study repository provides the final paper and notebook.
+Both cover the same drawing-analysis flow.
+
+Here you can inspect Python executables and training helpers; the dialogue-study repository provides the final paper and notebook.
 
 <a id="-주요-기술과-처리-흐름"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Main technologies and processing flow
 
@@ -158,6 +176,8 @@ The requested model name in code is `gpt-4o-mini`; check actual service access i
 <a name="quick-start"></a>
 
 <a id="-빠른-시작"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Quick start
 
@@ -183,15 +203,17 @@ Environment variables in `config.py` and the app's own paths in `app.py` are man
 
 <a id="-데이터-구성과-실험-설정"></a>
 
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Data and experiment settings
 
 | Item | What to check |
-| --- | --- |
-| Drawing input | Image to pass to the app and its read/save paths |
-| YOLO weights | A model trained for the relevant drawing objects |
-| Report | Configured to generate `result/report.pdf` |
-| Example training classes | `door`, `roof`, and `tree` in `train_yolo_pipeline.py` |
-| Example training settings | 30 epochs, image size 640, batch 8 |
+| :--- | :--- |
+| **Drawing input** | Image to pass to the app and its read/save paths |
+| **YOLO weights** | A model trained for the relevant drawing objects |
+| **Report** | Configured to generate `result/report.pdf` |
+| **Example training classes** | `door`, `roof`, and `tree` in `train_yolo_pipeline.py` |
+| **Example training settings** | 30 epochs, image size 640, batch 8 |
 
 `train_yolo_pipeline.py` creates example labels at fixed positions and uses the same image folder for training and validation. Validation values from this configuration describe fit to training materials; generalization evaluation requires separate ground-truth labels and independent test data.
 
@@ -202,7 +224,7 @@ Environment variables in `config.py` and the app's own paths in `app.py` are man
 ### Preserved training workflows
 
 | File | Inputs, outputs, and settings |
-| --- | --- |
+| :--- | :--- |
 | <a id="layout18-table-6-row-1"></a> `synthetic_drawings_generator.py` | Combines 33 shape types in an image; configured to generate 50,000 training images and 50,000 validation images with YOLO labels |
 | <a id="layout18-table-6-row-2"></a> `yolo_single_object_dataset.py` | Configured to generate 10,000 training and 10,000 validation single-object images for each of 33 classes |
 | <a id="layout18-table-6-row-3"></a> `train_yolo_dataset.py` | A separate training loop with image size 512, batch 16, and 30 target-setting iterations in units of 50 epochs |
@@ -217,7 +239,11 @@ Environment variables in `config.py` and the app's own paths in `app.py` are man
 
 These generated-image counts are **targets configured in code**. `train_yolo_dataset.py` copies the training folder when no validation folder exists, and calculates `resume_flag` without passing it to `model.train()`. Connecting training resumption remains an area needing work.
 
-The fine-tuning files use different generations of JSONL formats and SDK/CLI calls. They are preserved separately from the base app and should not be run together without checking current service compatibility. Example sentences are neither actual response data nor validated psychological-assessment criteria.
+The fine-tuning files use different generations of JSONL formats and SDK/CLI calls.
+
+They are preserved separately from the base app and should not be run together without checking current service compatibility.
+
+Example sentences are neither actual response data nor validated psychological-assessment criteria.
 
 `ask_gpt()` sends one entered question without automatically appending earlier conversation or drawing-analysis results.
 
@@ -231,16 +257,18 @@ Generated messages are research-prototype outputs; psychological interpretation 
 
 <a id="️-문제-해결"></a>
 
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Troubleshooting
 
 | Symptom | What to check |
-| --- | --- |
+| :--- | :--- |
 | `OPENAI_API_KEY` error | Whether the running process can read the environment variable |
-| Weights-file error | The model path directly specified in `app.py` |
-| Input cannot be saved | Existence and write permission of `INPUT_DIR` |
-| Korean text fails in PDF | Font-file path and FPDF package configuration |
-| No detections | Input, model classes, and confidence settings together |
-| API call fails | Service authentication, connectivity, and model-access permissions |
+| **Weights-file error** | The model path directly specified in `app.py` |
+| **Input cannot be saved** | Existence and write permission of `INPUT_DIR` |
+| **Korean text fails in PDF** | Font-file path and FPDF package configuration |
+| **No detections** | Input, model classes, and confidence settings together |
+| **API call fails** | Service authentication, connectivity, and model-access permissions |
 
 ---
 
@@ -248,25 +276,35 @@ A study connecting processing stages from drawing input to report output.
 
 <a id="-실행-경로"></a>
 
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Execution paths
 
-Run from the repository root. Model, input, and training-material paths are relative to that folder; prepare required models and data before execution.
+**Run from the repository root.**
+
+Model, input, and training-material paths are relative to that folder; prepare required models and data before execution.
 
 <a id="️-자료-폴더와-차수별-변화"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Material folders and revision changes
 
 | Material | Folder | Description and comparison or structure |
-| --- | --- | --- |
-| Base version | [Material folder](../docs) | [Content (Korean source)](../docs/versions/stage-1.md)<br>[Comparison and structure (Korean source)](../docs/VERSIONS.md) |
+| :---: | :--- | :--- |
+| **Base version** | [Material folder](../docs) | [Content (Korean source)](../docs/versions/stage-1.md)<br>[Comparison and structure (Korean source)](../docs/VERSIONS.md) |
 
 <a id="-기본-앱과-학습-보조의-세부-구성"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Detailed base-app and training-helper structure
 
 <a name="purpose"></a>
 
 <a id="-이-구성에서-하는-일"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Implementation purpose
 
@@ -278,25 +316,31 @@ The text-question area on the right makes a separate request. `ask_gpt()` sends 
 
 This should not be described as a system in which the language model directly reads detailed object locations, counts, or psychological meaning.
 
-The materials group the base app, data generation, YOLO training, text-training-data preparation, and API entry points. The drawing-analysis app and the helpers that generate data or request training run through separate workflows.
+The materials group the base app, data generation, YOLO training, text-training-data preparation, and API entry points.
+
+The drawing-analysis app and the helpers that generate data or request training run through separate workflows.
 
 <a id="-주요-기능"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Features
 
 | Feature | Actual processing | File to inspect |
-| --- | --- | --- |
-| Drawing analysis | Convert RGB input to BGR, save a temporary JPEG, and run YOLO | `analyze_and_suggest()` in [app.py](../app.py) |
-| Detection summary | Check whether the first inference result has detection boxes and record success/failure and time | `has_det`, `analysis_summary` in [app.py](../app.py) |
-| Message generation | Send the detection summary as a text request asking for a 10~15-sentence comment | `client.chat.completions.create()` in [app.py](../app.py) |
-| PDF report | Place the summary, generated message, and input drawing in an A4 report | `build_pdf()` in [app.py](../app.py) |
-| Separate question | Send one question as an independent text request | `ask_gpt()` in [app.py](../app.py) |
-| HTTP entry point | Pass `message` from a `/gpt` POST to a model request | [fastAPI.py](../fastAPI.py) |
-| Training helpers | Shape-image/YOLO-label generation, training, and JSONL/fine-tuning request preparation | [Training workflows](#training) below |
+| :--- | :--- | :--- |
+| **Drawing analysis** | Convert RGB input to BGR, save a temporary JPEG, and run YOLO | `analyze_and_suggest()` in [app.py](../app.py) |
+| **Detection summary** | Check whether the first inference result has detection boxes and record success/failure and time | `has_det`, `analysis_summary` in [app.py](../app.py) |
+| **Message generation** | Send the detection summary as a text request asking for a 10~15-sentence comment | `client.chat.completions.create()` in [app.py](../app.py) |
+| **PDF report** | Place the summary, generated message, and input drawing in an A4 report | `build_pdf()` in [app.py](../app.py) |
+| **Separate question** | Send one question as an independent text request | `ask_gpt()` in [app.py](../app.py) |
+| **HTTP entry point** | Pass `message` from a `/gpt` POST to a model request | [fastAPI.py](../fastAPI.py) |
+| **Training helpers** | Shape-image/YOLO-label generation, training, and JSONL/fine-tuning request preparation | [Training workflows](#training) below |
 
 <a name="flow"></a>
 
 <a id="-입력--처리--출력"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Input, processing, and output
 
@@ -313,19 +357,23 @@ flowchart LR
 ```
 
 | Input | Processing | Output and meaning |
-| --- | --- | --- |
-| Drawing uploaded to Gradio | Run YOLO at `conf=0.05`, `imgsz=640` | A summary of whether at least one detection box exists |
-| Detection presence and analysis time | Text request to `gpt-4o-mini` | A generated counseling-style message, not a validated psychological judgment |
-| Summary, message, and input drawing | Create a document with FPDF | `result/report.pdf` |
-| One text question | Separate API request | Response to that question |
+| :--- | :--- | :--- |
+| **Drawing uploaded to Gradio** | Run YOLO at `conf=0.05`, `imgsz=640` | A summary of whether at least one detection box exists |
+| **Detection presence and analysis time** | Text request to `gpt-4o-mini` | A generated counseling-style message, not a validated psychological judgment |
+| **Summary, message, and input drawing** | Create a document with FPDF | `result/report.pdf` |
+| **One text question** | Separate API request | Response to that question |
 
-The drawing-analysis input sent to the language model is text summarizing detection success/failure. This is not a multimodal request sending drawing bytes or detailed box coordinates to the model.
+The drawing-analysis input sent to the language model is text summarizing detection success/failure.
+
+This is not a multimodal request sending drawing bytes or detailed box coordinates to the model.
 
 The result image also returns the original RGB drawing without newly drawn detection boxes.
 
 <a name="files"></a>
 
 <a id="-실제-폴더와-모듈"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Actual folders and modules
 
@@ -346,10 +394,12 @@ The result image also returns the original RGB drawing without newly drawn detec
 └── list_finetuning_jops.py
 ```
 
-The list above contains execution and helper code. The paths below are inputs/outputs used when the app or training code runs. Having code does not establish that models and data are ready.
+**The list above contains execution and helper code.**
+
+The paths below are inputs/outputs used when the app or training code runs. Having code does not establish that models and data are ready.
 
 | Required runtime location | Purpose |
-| --- | --- |
+| :--- | :--- |
 | <a id="layout18-table-11-row-1"></a> `input/` | Folder for saving an uploaded drawing as `temp.jpg`.<br>The app does not create this folder automatically; prepare it first. |
 | <a id="layout18-table-11-row-2"></a> `result/` | Report folder created by the app |
 | <a id="layout18-table-11-row-3"></a> `drawing_yolo_run/v8_finetune/weights/last.pt` | YOLO weights read by the base app |
@@ -359,12 +409,14 @@ The list above contains execution and helper code. The paths below are inputs/ou
 
 <a id="️-환경과-설정"></a>
 
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Execution environment and settings
 
 The base app requires Python, `gradio`, `ultralytics`, `opencv-python`, `fpdf2`, and `openai`. Model weights and a Korean font must be prepared separately. Distinguish SDK calls used by the app, API, and fine-tuning helpers when preparing the environment.
 
 | Setting | Value read by the base app | Where to change it |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | <a id="layout18-table-12-row-1"></a> API authentication | Process `OPENAI_API_KEY` | Your execution environment |
 | <a id="layout18-table-12-row-2"></a> YOLO weights | `./drawing_yolo_run/v8_finetune/weights/last.pt` | `YOLO_MODEL_PATH` in `app.py` |
 | <a id="layout18-table-12-row-3"></a> Working folder | `./` | `PROJECT_DIR` in `app.py` |
@@ -377,6 +429,8 @@ The base app requires Python, `gradio`, `ultralytics`, `opencv-python`, `fpdf2`,
 <a name="usage"></a>
 
 <a id="-실행과-사용-방법"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Running and using the app
 
@@ -405,24 +459,30 @@ python -m venv .venv
 
 <a id="-함께-보관한-학습-경로-1"></a>
 
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Preserved training workflows
 
 | Workflow | Input, processing, and output | Interpretation cautions |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | <a id="layout18-table-13-row-1"></a> [Composite drawing generation](../synthetic_drawings_generator.py) | Combine 33 shape types into size-640 images and YOLO labels.<br>The target is 50,000 training images and 50,000 validation images. | This is a code generation target, not an acquired-data count or completion record. |
 | <a id="layout18-table-13-row-2"></a> [Single-object generation](../yolo_single_object_dataset.py) | Configure 10,000 training and 10,000 validation single-object images per class | Check names, colors, and placement rules for the 33 classes in the generator. |
-| <a id="layout18-table-13-row-3"></a> [12-patch example](../train_yolo_pipeline.py) | Split one drawing into 3×4 patches and create fixed example box labels for doors, roofs, and trees. Settings: 30 epochs·640·batch 8. | Labels are not automatically established ground truth for actual objects; train and val use the same image folder. |
+| <a id="layout18-table-13-row-3"></a> [12-patch example](../train_yolo_pipeline.py) | Split one drawing into 3×4 patches and create fixed example box labels for doors, roofs, and trees.<br>Settings: 30 epochs·640·batch 8. | Labels are not automatically established ground truth for actual objects; train and val use the same image folder. |
 | <a id="layout18-table-13-row-4"></a> [Separate training loop](../train_yolo_dataset.py) | Image size 512·batch16; 30 target-setting iterations in units of 50 epochs | Copy training data if validation data are absent. `resume_flag` is calculated but not passed to training. |
 | <a id="layout18-table-13-row-5"></a> [Single-drawing inference](../train_result_check.py) | Infer on specified weights and one input at `conf=0.25` | This differs from the app's 0.05 threshold and is not full-test-set performance. |
 
 
 Text-training helpers split into [example-sentence CSV generation](../finetune_samples.py) → [older prompt/completion JSONL conversion](../csv_to_jsonl.py), or [conversational JSONL/CLI requests](../build_and_finetune.py). [fine_tuning.py](../fine_tuning.py) requests file upload and fine-tuning-job creation; [list_finetuning_jops.py](../list_finetuning_jops.py) lists jobs.
 
-The 10 example sentences are not actual counseling-response data. Opening or inspecting these files differs from executing paid external requests. Do not run helper code from different SDK/CLI generations together indiscriminately.
+The 10 example sentences are not actual counseling-response data. Opening or inspecting these files differs from executing paid external requests.
+
+Do not run helper code from different SDK/CLI generations together indiscriminately.
 
 <a name="results"></a>
 
 <a id="-결과-읽기"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Reading results
 
@@ -442,10 +502,12 @@ The related paper and evaluation notebook are available separately in the [Art T
 
 <a id="️-알려진-제약과-문제-해결"></a>
 
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Limitations and troubleshooting
 
 | Symptom or constraint | Cause and what to inspect |
-| --- | --- |
+| :--- | :--- |
 | <a id="layout18-table-14-row-1"></a> API-key error at startup | `OPENAI_API_KEY` is read during module initialization.<br>Check the running process's environment. |
 | <a id="layout18-table-14-row-2"></a> Weights loading fails | Check that the app's `last.pt` exists and is compatible with the YOLO model. |
 | <a id="layout18-table-14-row-3"></a> Drawing cannot be saved | Check `input/` and write permission.<br>A call without an uploaded drawing is not separately handled. |
@@ -458,6 +520,8 @@ The related paper and evaluation notebook are available separately in the [Art T
 
 
 <a id="-구성과-변경-기록"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Structure and change history
 
