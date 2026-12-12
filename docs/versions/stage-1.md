@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="stage-1.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Drawing-Analysis-Project&amp;view=doc&amp;file=docs%2Fversions%2Fstage-1.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="stage-1.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Drawing-Analysis-Project&amp;view=doc&amp;file=docs%2Fversions%2Fstage-1.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-기본-구성--그림-분석에서-대화와-pdf까지"></a>
@@ -23,8 +22,6 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
 <!-- semantic-revision17:level-1:start -->
@@ -41,7 +38,7 @@
 
 ### LEVEL 1 · 기본 앱에서 실제로 전달되는 정보
 
-**그림을 올리면 모델이 무언가를 찾았는지 먼저 확인하고 그 사실을 문장으로 전달합니다.**
+그림을 올리면 모델이 무언가를 찾았는지 먼저 확인하고 그 사실을 문장으로 전달합니다.
 
 언어 모델이 그림 자체를 보고 심리를 판단하는 흐름은 아닙니다. 왼쪽 분석 뒤 그림·메시지·PDF를 확인하고, 오른쪽 질문은 필요한 문맥을 직접 적어 사용하세요.
 
@@ -52,7 +49,6 @@
 | <a id="layout18-table-1-row-3"></a> 화면과 PDF | 결과 RGB 그림은 입력 그림을 돌려 준 것이며 검출 상자를 새로 그리지 않습니다.<br>FPDF가 시각·요약·메시지·입력 그림을 A4 PDF로 묶습니다. |
 | <a id="layout18-table-1-row-4"></a> 별도 질문과 API | 오른쪽 ask_gpt는 질문 한 건만 보내며 이전 대화·그림 분석을 자동 포함하지 않습니다. fastAPI.py의/gpt POST는 별도 진입점으로 SDK 방식·모델 이름도 별도로 확인합니다. |
 | <a id="layout18-table-1-row-5"></a> 단일 그림 검사 | train_result_check.py의 conf =0.25 는 기본 앱의 0.05와 다릅니다.<br>한 장의 추론 결과를 전체 시험 성능이나 심리 이해 성공으로 바꾸지 않습니다. |
-
 
 <a id="semantic-setup-level-1"></a>
 
@@ -67,7 +63,6 @@
 | <a id="layout18-table-2-row-3"></a> 입력 수동·출력 자동 | input/은 먼저 준비해야 합니다.<br>업로드는 input/temp.jpg에 저장하고 result/는 코드가 생성해 result/report.pdf를 씁니다.<br>폴더 존재와 쓰기 권한을 확인합니다. |
 | <a id="layout18-table-2-row-4"></a> config.py와 앱 설정 | config.py에 환경 변수 설정이 있어도 기본 app.py는 그 모듈을 가져오지 않고 자체 경로를 씁니다.<br>환경 변수 이름만 바꾸면 모든 앱 경로가 바뀐다고 생각하지 않습니다. |
 | <a id="layout18-table-2-row-5"></a> 실행과 결과 보관 | 원문의 가상 환경 준비·app.py 실행 명령을 저장소 루트에서 사용합니다.<br>Gradio 주소를 연 뒤 결과를 확인하고 필요한 그림/PDF 는 다음 실행 전에 별도로 보관합니다. |
-
 
 <a id="semantic-training-level-1"></a>
 
@@ -85,12 +80,11 @@
 | <a id="layout18-table-3-row-4"></a> 재개 연결 | resume_flag를 계산해도 model.train() 인자로 전달하지 않습니다.<br>플래그가 있다는 사실만으로 이전 학습을 정상 재개한다고 판단할 수 없습니다. |
 | <a id="layout18-table-3-row-5"></a> 기본 앱과의 관계 | 그림 생성·패치 라벨·YOLO 학습은 별도 보조 경로입니다.<br>이미 준비한 가중치로 앱을 쓰는 데 이 모든 데이터를 새로 만들거나 외부 미세조정을 먼저 실행할 필요는 없습니다. |
 
-
 <a id="semantic-finetuning-level-1"></a>
 
 ### LEVEL 1 · 텍스트 학습 보조와 외부 요청
 
-**예시 문장을 파일로 바꾸는 단계와 서비스에 올려 학습을 요청하는 단계는 다릅니다.**
+예시 문장을 파일로 바꾸는 단계와 서비스에 올려 학습을 요청하는 단계는 다릅니다.
 
 앱을 읽어 보려는 목적으로 외부 학습 요청까지 실행하지 않습니다. 문장 10개를 실제 사람의 상담 기록이나 치료 기준으로 해석하지 마세요.
 
@@ -100,7 +94,6 @@
 | <a id="layout18-table-4-row-2"></a> 서로 다른 JSONL 경로 | csv_to_jsonl.py는 기존 prompt/completion 형식, build_and_finetune.py는 대화형 JSONL과 기존 CLI의 데이터 준비·학습 명령을 사용합니다. |
 | <a id="layout18-table-4-row-3"></a> 작업 생성과 조회 | fine_tuning.py는 파일을 외부 API에 올려 미세 조정 작업 생성을 요청하고 list_finetuning_jops.py는 작업 목록을 조회합니다.<br>코드를 읽는 일과 유료 외부 요청 실행은 다릅니다. |
 | <a id="layout18-table-4-row-4"></a> SDK·CLI 호환성 | 보조 코드의 호출 세대가 서로 다릅니다.<br>기본 앱과 분리해 보고, 현재 패키지/서비스 호환성과 계정 접근 권한 확인 없이 일괄 실행하지 않습니다. |
-
 
 <a id="semantic-failures-level-1"></a>
 
@@ -117,7 +110,6 @@
 | <a id="layout18-table-5-row-3"></a> API 오류가 PDF에 포함될 수 있음 | 예외가 메시지 문자열로 반환되어 그대로 보고서에 들어갈 수 있습니다.<br>정상 문장처럼 보이는 출력도 서비스 인증·연결·모델 접근 상태와 함께 확인합니다. |
 | <a id="layout18-table-5-row-4"></a> 공유 파일과 동시성 | input/temp.jpg·result/report.pdf가 고정되어 이전 결과를 덮어 씁니다.<br>요청별 이름·저장 공간·사용자별 분리·동시성 제어가 없는 프로토타입입니다. |
 | <a id="layout18-table-5-row-5"></a> 평가 범위 | 탐지 성공은 상자 ≥1,PDF는 생성 문서입니다.<br>그림 전체 이해·임상 진단·치료 효과·학습 자료 재사용 검증의 독립 성능을 보장하지 않습니다. |
-
 
 <!-- semantic-revision17:level-1:end -->
 
@@ -206,11 +198,9 @@
 | <a id="layout18-table-7-row-8"></a> 이전 대화나 그림이 질문에 반영되지 않음 | `ask_gpt()`는 입력 질문 한 건을 독립 요청으로 전달 |
 | <a id="layout18-table-7-row-9"></a> 학습이 이어진다고 표시되지만 재개가 불명확함 | `resume_flag`의 계산과 실제 `model.train()` 인자가 연결돼 있지 않음 |
 
-
 그림과 질문의 이전 내용이 자동으로 이어지지 않습니다. API 키·가중치·폰트 같은 준비물도 필요합니다. 이 앱의 출력으로 심리 진단이나 치료 효과를 판단하지 않습니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -218,8 +208,6 @@
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -249,12 +237,11 @@
 | <a id="layout18-table-8-row-4"></a> 별도 질문과 API | 오른쪽 ask_gpt는 질문 한 건만 보내며 이전 대화·그림 분석을 자동 포함하지 않습니다. fastAPI.py의/gpt POST는 별도 진입점으로 SDK 방식·모델 이름도 별도로 확인합니다. |
 | <a id="layout18-table-8-row-5"></a> 단일 그림 검사 | train_result_check.py의 conf =0.25 는 기본 앱의 0.05와 다릅니다.<br>한 장의 추론 결과를 전체 시험 성능이나 심리 이해 성공으로 바꾸지 않습니다. |
 
-
 <a id="semantic-setup-level-2"></a>
 
 ### LEVEL 2 · 실행 경로와 준비물
 
-**인증은 서비스 요청을 가능하게하고 가중치는 탐지를, 폰트는 한글 PDF를 가능하게합니다.**
+인증은 서비스 요청을 가능하게하고 가중치는 탐지를, 폰트는 한글 PDF를 가능하게합니다.
 
 입력 저장과 출력 문서 생성은 별도 파일 단계입니다. 준비물을 각 단계에 연결하면 어디에서 실패했는지 찾기 쉽습니다.
 
@@ -266,12 +253,11 @@
 | <a id="layout18-table-9-row-4"></a> config.py와 앱 설정 | config.py에 환경 변수 설정이 있어도 기본 app.py는 그 모듈을 가져오지 않고 자체 경로를 씁니다.<br>환경 변수 이름만 바꾸면 모든 앱 경로가 바뀐다고 생각하지 않습니다. |
 | <a id="layout18-table-9-row-5"></a> 실행과 결과 보관 | 원문의 가상 환경 준비·app.py 실행 명령을 저장소 루트에서 사용합니다.<br>Gradio 주소를 연 뒤 결과를 확인하고 필요한 그림/PDF 는 다음 실행 전에 별도로 보관합니다. |
 
-
 <a id="semantic-training-level-2"></a>
 
 ### LEVEL 2 · 그림 생성 목표와 YOLO 학습의 한계
 
-**데이터 생성은 학습 입력을 만들고 학습은 가중치를 바꾸며 기본 앱은 준비된 가중치로 추론합니다.**
+데이터 생성은 학습 입력을 만들고 학습은 가중치를 바꾸며 기본 앱은 준비된 가중치로 추론합니다.
 
 서로 독립된 경로입니다. train/val 재사용과 검증폴더 복사는 평가 자료의 독립성을 약화시키는 공통 한계입니다.
 
@@ -283,12 +269,11 @@
 | <a id="layout18-table-10-row-4"></a> 재개 연결 | resume_flag를 계산해도 model.train() 인자로 전달하지 않습니다.<br>플래그가 있다는 사실만으로 이전 학습을 정상 재개한다고 판단할 수 없습니다. |
 | <a id="layout18-table-10-row-5"></a> 기본 앱과의 관계 | 그림 생성·패치 라벨·YOLO 학습은 별도 보조 경로입니다.<br>이미 준비한 가중치로 앱을 쓰는 데 이 모든 데이터를 새로 만들거나 외부 미세조정을 먼저 실행할 필요는 없습니다. |
 
-
 <a id="semantic-finetuning-level-2"></a>
 
 ### LEVEL 2 · 텍스트 학습 보조와 외부 요청
 
-**CSV→JSONL 변환은 자료 형식 변경이고 미세조정 요청은 외부 모델 학습 작업입니다.**
+CSV→JSONL 변환은 자료 형식 변경이고 미세조정 요청은 외부 모델 학습 작업입니다.
 
 기존 형식과 대화형 형식의 경로가 나뉘므로 파일 확장자가 같아도 같은 요청으로 사용할 수 없습니다.
 
@@ -298,7 +283,6 @@
 | <a id="layout18-table-11-row-2"></a> 서로 다른 JSONL 경로 | csv_to_jsonl.py는 기존 prompt/completion 형식, build_and_finetune.py는 대화형 JSONL과 기존 CLI의 데이터 준비·학습 명령을 사용합니다. |
 | <a id="layout18-table-11-row-3"></a> 작업 생성과 조회 | fine_tuning.py는 파일을 외부 API에 올려 미세 조정 작업 생성을 요청하고 list_finetuning_jops.py는 작업 목록을 조회합니다.<br>코드를 읽는 일과 유료 외부 요청 실행은 다릅니다. |
 | <a id="layout18-table-11-row-4"></a> SDK·CLI 호환성 | 보조 코드의 호출 세대가 서로 다릅니다.<br>기본 앱과 분리해 보고, 현재 패키지/서비스 호환성과 계정 접근 권한 확인 없이 일괄 실행하지 않습니다. |
-
 
 <a id="semantic-failures-level-2"></a>
 
@@ -315,7 +299,6 @@
 | <a id="layout18-table-12-row-3"></a> API 오류가 PDF에 포함될 수 있음 | 예외가 메시지 문자열로 반환되어 그대로 보고서에 들어갈 수 있습니다.<br>정상 문장처럼 보이는 출력도 서비스 인증·연결·모델 접근 상태와 함께 확인합니다. |
 | <a id="layout18-table-12-row-4"></a> 공유 파일과 동시성 | input/temp.jpg·result/report.pdf가 고정되어 이전 결과를 덮어 씁니다.<br>요청별 이름·저장 공간·사용자별 분리·동시성 제어가 없는 프로토타입입니다. |
 | <a id="layout18-table-12-row-5"></a> 평가 범위 | 탐지 성공은 상자 ≥1,PDF는 생성 문서입니다.<br>그림 전체 이해·임상 진단·치료 효과·학습 자료 재사용 검증의 독립 성능을 보장하지 않습니다. |
-
 
 <!-- semantic-revision17:level-2:end -->
 
@@ -404,11 +387,9 @@ app.py의 analyze_and_suggest가 그림을 저장하고 YOLO를 호출합니다.
 | <a id="layout18-table-14-row-8"></a> 이전 대화나 그림이 질문에 반영되지 않음 | `ask_gpt()`는 입력 질문 한 건을 독립 요청으로 전달 |
 | <a id="layout18-table-14-row-9"></a> 학습이 이어진다고 표시되지만 재개가 불명확함 | `resume_flag`의 계산과 실제 `model.train()` 인자가 연결돼 있지 않음 |
 
-
 원본 그림과 상세 좌표가 언어 모델에 전달되지 않는 한계를 기억합니다. 고정 저장 이름과 예외 표시도 확인해야 합니다. 앱에서 보이는 완성된 PDF가 독립 평가 자료를 뜻하지는 않습니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -416,8 +397,6 @@ app.py의 analyze_and_suggest가 그림을 저장하고 YOLO를 호출합니다.
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -435,7 +414,7 @@ app.py의 analyze_and_suggest가 그림을 저장하고 YOLO를 호출합니다.
 
 ### LEVEL 3 · 기본 앱에서 실제로 전달되는 정보
 
-**app.py 진입점에서 640/0.05를 확인하고 왼쪽 그림 분석의 세 출력(입력 그림·메시지·PDF)을 대조하세요.**
+app.py 진입점에서 640/0.05를 확인하고 왼쪽 그림 분석의 세 출력(입력 그림·메시지·PDF)을 대조하세요.
 
 단일 검사 0.25와 혼합하지 않습니다. 오른쪽 ask_gpt는 독립 질문이므로 이전 메시지에 의존하는 질문에는 문맥을 넣어야 합니다.
 
@@ -447,12 +426,11 @@ app.py의 analyze_and_suggest가 그림을 저장하고 YOLO를 호출합니다.
 | <a id="layout18-table-15-row-4"></a> 별도 질문과 API | 오른쪽 ask_gpt는 질문 한 건만 보내며 이전 대화·그림 분석을 자동 포함하지 않습니다. fastAPI.py의/gpt POST는 별도 진입점으로 SDK 방식·모델 이름도 별도로 확인합니다. |
 | <a id="layout18-table-15-row-5"></a> 단일 그림 검사 | train_result_check.py의 conf =0.25 는 기본 앱의 0.05와 다릅니다.<br>한 장의 추론 결과를 전체 시험 성능이나 심리 이해 성공으로 바꾸지 않습니다. |
 
-
 <a id="semantic-setup-level-3"></a>
 
 ### LEVEL 3 · 실행 경로와 준비물
 
-**가상 환경 패키지를 준비한 뒤 프로세스의 키,app.py의 세 경로, input/쓰기 순서로 점검하세요.**
+가상 환경 패키지를 준비한 뒤 프로세스의 키,app.py의 세 경로, input/쓰기 순서로 점검하세요.
 
 결과는 고정 이름으로 저장되므로 보관이 필요하면 먼저 복사합니다. 환경 변수 기반 config와 기본 앱의 직접 지정 경로를 각각 확인합니다.
 
@@ -464,12 +442,11 @@ app.py의 analyze_and_suggest가 그림을 저장하고 YOLO를 호출합니다.
 | <a id="layout18-table-16-row-4"></a> config.py와 앱 설정 | config.py에 환경 변수 설정이 있어도 기본 app.py는 그 모듈을 가져오지 않고 자체 경로를 씁니다.<br>환경 변수 이름만 바꾸면 모든 앱 경로가 바뀐다고 생각하지 않습니다. |
 | <a id="layout18-table-16-row-5"></a> 실행과 결과 보관 | 원문의 가상 환경 준비·app.py 실행 명령을 저장소 루트에서 사용합니다.<br>Gradio 주소를 연 뒤 결과를 확인하고 필요한 그림/PDF 는 다음 실행 전에 별도로 보관합니다. |
 
-
 <a id="semantic-training-level-3"></a>
 
 ### LEVEL 3 · 그림 생성 목표와 YOLO 학습의 한계
 
-**실행할 보조 파일을 먼저 골라 생성 목표·저장 위치·라벨 형식을 확인하세요. 512/b16의 반복 루프와 640/b8의 패치 예시를 같은 학습 설정으로 합치지 않습니다.**
+실행할 보조 파일을 먼저 골라 생성 목표·저장 위치·라벨 형식을 확인하세요. 512/b16의 반복 루프와 640/b8의 패치 예시를 같은 학습 설정으로 합치지 않습니다.
 
 독립 평가가 필요하면 실제 정답과 분리된 시험 자료가 추가로 필요합니다.
 
@@ -480,7 +457,6 @@ app.py의 analyze_and_suggest가 그림을 저장하고 YOLO를 호출합니다.
 | <a id="layout18-table-17-row-3"></a> 별도 학습 루프 | train_yolo_dataset.py는 512·batch16·50epoch 단위 목표를 30회 설정합니다.<br>검증 폴더가 없으면 학습 폴더를 복사하므로 독립 시험 분할이 아닙니다. |
 | <a id="layout18-table-17-row-4"></a> 재개 연결 | resume_flag를 계산해도 model.train() 인자로 전달하지 않습니다.<br>플래그가 있다는 사실만으로 이전 학습을 정상 재개한다고 판단할 수 없습니다. |
 | <a id="layout18-table-17-row-5"></a> 기본 앱과의 관계 | 그림 생성·패치 라벨·YOLO 학습은 별도 보조 경로입니다.<br>이미 준비한 가중치로 앱을 쓰는 데 이 모든 데이터를 새로 만들거나 외부 미세조정을 먼저 실행할 필요는 없습니다. |
-
 
 <a id="semantic-finetuning-level-3"></a>
 
@@ -497,7 +473,6 @@ app.py의 analyze_and_suggest가 그림을 저장하고 YOLO를 호출합니다.
 | <a id="layout18-table-18-row-3"></a> 작업 생성과 조회 | fine_tuning.py는 파일을 외부 API에 올려 미세 조정 작업 생성을 요청하고 list_finetuning_jops.py는 작업 목록을 조회합니다.<br>코드를 읽는 일과 유료 외부 요청 실행은 다릅니다. |
 | <a id="layout18-table-18-row-4"></a> SDK·CLI 호환성 | 보조 코드의 호출 세대가 서로 다릅니다.<br>기본 앱과 분리해 보고, 현재 패키지/서비스 호환성과 계정 접근 권한 확인 없이 일괄 실행하지 않습니다. |
 
-
 <a id="semantic-failures-level-3"></a>
 
 ### LEVEL 3 · 증상별 확인점과 결과의 경계
@@ -513,7 +488,6 @@ app.py의 analyze_and_suggest가 그림을 저장하고 YOLO를 호출합니다.
 | <a id="layout18-table-19-row-3"></a> API 오류가 PDF에 포함될 수 있음 | 예외가 메시지 문자열로 반환되어 그대로 보고서에 들어갈 수 있습니다.<br>정상 문장처럼 보이는 출력도 서비스 인증·연결·모델 접근 상태와 함께 확인합니다. |
 | <a id="layout18-table-19-row-4"></a> 공유 파일과 동시성 | input/temp.jpg·result/report.pdf가 고정되어 이전 결과를 덮어 씁니다.<br>요청별 이름·저장 공간·사용자별 분리·동시성 제어가 없는 프로토타입입니다. |
 | <a id="layout18-table-19-row-5"></a> 평가 범위 | 탐지 성공은 상자 ≥1,PDF는 생성 문서입니다.<br>그림 전체 이해·임상 진단·치료 효과·학습 자료 재사용 검증의 독립 성능을 보장하지 않습니다. |
-
 
 <!-- semantic-revision17:level-3:end -->
 
@@ -604,11 +578,9 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-21-row-8"></a> 이전 대화나 그림이 질문에 반영되지 않음 | `ask_gpt()`는 입력 질문 한 건을 독립 요청으로 전달 |
 | <a id="layout18-table-21-row-9"></a> 학습이 이어진다고 표시되지만 재개가 불명확함 | `resume_flag`의 계산과 실제 `model.train()` 인자가 연결돼 있지 않음 |
 
-
 실행 조건 부재·외부 요청 실패·자료 재사용을 분리해 기록합니다. 설정을 확인하지 않은 미세조정 호출을 수행하지 않습니다. 실제 개인 상담 자료나 인증값을 공개 산출물에 넣지 않습니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -616,8 +588,6 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -647,12 +617,11 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-22-row-4"></a> 별도 질문과 API | 오른쪽 ask_gpt는 질문 한 건만 보내며 이전 대화·그림 분석을 자동 포함하지 않습니다. fastAPI.py의/gpt POST는 별도 진입점으로 SDK 방식·모델 이름도 별도로 확인합니다. |
 | <a id="layout18-table-22-row-5"></a> 단일 그림 검사 | train_result_check.py의 conf =0.25 는 기본 앱의 0.05와 다릅니다.<br>한 장의 추론 결과를 전체 시험 성능이나 심리 이해 성공으로 바꾸지 않습니다. |
 
-
 <a id="semantic-setup-level-4"></a>
 
 ### LEVEL 4 · 실행 경로와 준비물
 
-**모듈 초기화 인증과 상대 경로 해석은 실행 cwd에 영향을 받습니다. config의 정의와 실제 import 경로를 구분하고 기본 Gradio와 별도 API 진입점의 의존성을 따로 확인해야 합니다.**
+모듈 초기화 인증과 상대 경로 해석은 실행 cwd에 영향을 받습니다. config의 정의와 실제 import 경로를 구분하고 기본 Gradio와 별도 API 진입점의 의존성을 따로 확인해야 합니다.
 
 사용자별 저장 분리는 현재 구성에 없습니다.
 
@@ -664,12 +633,11 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-23-row-4"></a> config.py와 앱 설정 | config.py에 환경 변수 설정이 있어도 기본 app.py는 그 모듈을 가져오지 않고 자체 경로를 씁니다.<br>환경 변수 이름만 바꾸면 모든 앱 경로가 바뀐다고 생각하지 않습니다. |
 | <a id="layout18-table-23-row-5"></a> 실행과 결과 보관 | 원문의 가상 환경 준비·app.py 실행 명령을 저장소 루트에서 사용합니다.<br>Gradio 주소를 연 뒤 결과를 확인하고 필요한 그림/PDF 는 다음 실행 전에 별도로 보관합니다. |
 
-
 <a id="semantic-training-level-4"></a>
 
 ### LEVEL 4 · 그림 생성 목표와 YOLO 학습의 한계
 
-**고정 라벨은 실제 객체 주석 파이프라인을 대신하지 못하며 학습폴더 복사는 검증 누수를 만들 수 있습니다.**
+고정 라벨은 실제 객체 주석 파이프라인을 대신하지 못하며 학습폴더 복사는 검증 누수를 만들 수 있습니다.
 
 재개 여부는 계산된 변수보다 model.train 호출 인자에서 결정되므로, 현재의 resume 연결 공백을 유지해 설명합니다.
 
@@ -681,12 +649,11 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-24-row-4"></a> 재개 연결 | resume_flag를 계산해도 model.train() 인자로 전달하지 않습니다.<br>플래그가 있다는 사실만으로 이전 학습을 정상 재개한다고 판단할 수 없습니다. |
 | <a id="layout18-table-24-row-5"></a> 기본 앱과의 관계 | 그림 생성·패치 라벨·YOLO 학습은 별도 보조 경로입니다.<br>이미 준비한 가중치로 앱을 쓰는 데 이 모든 데이터를 새로 만들거나 외부 미세조정을 먼저 실행할 필요는 없습니다. |
 
-
 <a id="semantic-finetuning-level-4"></a>
 
 ### LEVEL 4 · 텍스트 학습 보조와 외부 요청
 
-**데이터 포맷과 서비스 호출 계약의 세대 차이가 주요 경계입니다. prompt/completion과 메시지형 데이터를 무조건 같은 CLI에 넣으면 안 됩니다.**
+데이터 포맷과 서비스 호출 계약의 세대 차이가 주요 경계입니다. prompt/completion과 메시지형 데이터를 무조건 같은 CLI에 넣으면 안 됩니다.
 
 앱 추론과 학습 작업의 인증·비용·실행 수명도 다릅니다.
 
@@ -697,12 +664,11 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-25-row-3"></a> 작업 생성과 조회 | fine_tuning.py는 파일을 외부 API에 올려 미세 조정 작업 생성을 요청하고 list_finetuning_jops.py는 작업 목록을 조회합니다.<br>코드를 읽는 일과 유료 외부 요청 실행은 다릅니다. |
 | <a id="layout18-table-25-row-4"></a> SDK·CLI 호환성 | 보조 코드의 호출 세대가 서로 다릅니다.<br>기본 앱과 분리해 보고, 현재 패키지/서비스 호환성과 계정 접근 권한 확인 없이 일괄 실행하지 않습니다. |
 
-
 <a id="semantic-failures-level-4"></a>
 
 ### LEVEL 4 · 증상별 확인점과 결과의 경계
 
-**예외를 문자열로 되돌리는 경로와 공유 파일명은 성공 신호 및 데이터 격리의 한계입니다.**
+예외를 문자열로 되돌리는 경로와 공유 파일명은 성공 신호 및 데이터 격리의 한계입니다.
 
 업로드 부재 처리와 동시 요청 분리도 구현되지 않았습니다. 현재 보조 학습 경로의 재개와 평가 독립성까지 포함해 실패 경계를 분석해야 합니다.
 
@@ -713,7 +679,6 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-26-row-3"></a> API 오류가 PDF에 포함될 수 있음 | 예외가 메시지 문자열로 반환되어 그대로 보고서에 들어갈 수 있습니다.<br>정상 문장처럼 보이는 출력도 서비스 인증·연결·모델 접근 상태와 함께 확인합니다. |
 | <a id="layout18-table-26-row-4"></a> 공유 파일과 동시성 | input/temp.jpg·result/report.pdf가 고정되어 이전 결과를 덮어 씁니다.<br>요청별 이름·저장 공간·사용자별 분리·동시성 제어가 없는 프로토타입입니다. |
 | <a id="layout18-table-26-row-5"></a> 평가 범위 | 탐지 성공은 상자 ≥1,PDF는 생성 문서입니다.<br>그림 전체 이해·임상 진단·치료 효과·학습 자료 재사용 검증의 독립 성능을 보장하지 않습니다. |
-
 
 <!-- semantic-revision17:level-4:end -->
 
@@ -804,11 +769,9 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-28-row-8"></a> 이전 대화나 그림이 질문에 반영되지 않음 | `ask_gpt()`는 입력 질문 한 건을 독립 요청으로 전달 |
 | <a id="layout18-table-28-row-9"></a> 학습이 이어진다고 표시되지만 재개가 불명확함 | `resume_flag`의 계산과 실제 `model.train()` 인자가 연결돼 있지 않음 |
 
-
 문맥 손실·동시 저장 충돌·외부 의존성·평가 누수가 설계 검토 지점입니다. 고정 이름과 비분리 요청은 기능 범위의 제한이며, 이를 숨기고 다중 사용자 상담 시스템으로 설명하지 않습니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -816,8 +779,6 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -827,7 +788,7 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 
 ### LEVEL 5 · 기본 앱에서 실제로 전달되는 정보
 
-**has_det 기반 성공 정의,0.05/640과 단일 검사 0.25, 텍스트-only 요청, 입력 RGB 반환의 실제 데이터 흐름을 기준으로 검토합니다.**
+has_det 기반 성공 정의,0.05/640과 단일 검사 0.25, 텍스트-only 요청, 입력 RGB 반환의 실제 데이터 흐름을 기준으로 검토합니다.
 
 탐지·언어 생성·문서화의 성공을 임상적 판정이나 치료 효과로 연결하는 증거는 제공되지 않습니다.
 
@@ -838,7 +799,6 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-29-row-3"></a> 화면과 PDF | 결과 RGB 그림은 입력 그림을 돌려 준 것이며 검출 상자를 새로 그리지 않습니다.<br>FPDF가 시각·요약·메시지·입력 그림을 A4 PDF로 묶습니다. |
 | <a id="layout18-table-29-row-4"></a> 별도 질문과 API | 오른쪽 ask_gpt는 질문 한 건만 보내며 이전 대화·그림 분석을 자동 포함하지 않습니다. fastAPI.py의/gpt POST는 별도 진입점으로 SDK 방식·모델 이름도 별도로 확인합니다. |
 | <a id="layout18-table-29-row-5"></a> 단일 그림 검사 | train_result_check.py의 conf =0.25 는 기본 앱의 0.05와 다릅니다.<br>한 장의 추론 결과를 전체 시험 성능이나 심리 이해 성공으로 바꾸지 않습니다. |
-
 
 <a id="semantic-setup-level-5"></a>
 
@@ -853,7 +813,6 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-30-row-3"></a> 입력 수동·출력 자동 | input/은 먼저 준비해야 합니다.<br>업로드는 input/temp.jpg에 저장하고 result/는 코드가 생성해 result/report.pdf를 씁니다.<br>폴더 존재와 쓰기 권한을 확인합니다. |
 | <a id="layout18-table-30-row-4"></a> config.py와 앱 설정 | config.py에 환경 변수 설정이 있어도 기본 app.py는 그 모듈을 가져오지 않고 자체 경로를 씁니다.<br>환경 변수 이름만 바꾸면 모든 앱 경로가 바뀐다고 생각하지 않습니다. |
 | <a id="layout18-table-30-row-5"></a> 실행과 결과 보관 | 원문의 가상 환경 준비·app.py 실행 명령을 저장소 루트에서 사용합니다.<br>Gradio 주소를 연 뒤 결과를 확인하고 필요한 그림/PDF 는 다음 실행 전에 별도로 보관합니다. |
-
 
 <a id="semantic-training-level-5"></a>
 
@@ -871,12 +830,11 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-31-row-4"></a> 재개 연결 | resume_flag를 계산해도 model.train() 인자로 전달하지 않습니다.<br>플래그가 있다는 사실만으로 이전 학습을 정상 재개한다고 판단할 수 없습니다. |
 | <a id="layout18-table-31-row-5"></a> 기본 앱과의 관계 | 그림 생성·패치 라벨·YOLO 학습은 별도 보조 경로입니다.<br>이미 준비한 가중치로 앱을 쓰는 데 이 모든 데이터를 새로 만들거나 외부 미세조정을 먼저 실행할 필요는 없습니다. |
 
-
 <a id="semantic-finetuning-level-5"></a>
 
 ### LEVEL 5 · 텍스트 학습 보조와 외부 요청
 
-**예시 10 문장·기존/대화형 JSONL·구형 CLI·API 업로드/작업 생성/조회는 각각 다른 증거 수준입니다.**
+예시 10 문장·기존/대화형 JSONL·구형 CLI·API 업로드/작업 생성/조회는 각각 다른 증거 수준입니다.
 
 코드 존재로 학습 완료·서비스 호환·상담 성능을 주장하지 않으며 실 사용 데이터나 검증 기준을 만들어 채우지 않습니다.
 
@@ -887,12 +845,11 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-32-row-3"></a> 작업 생성과 조회 | fine_tuning.py는 파일을 외부 API에 올려 미세 조정 작업 생성을 요청하고 list_finetuning_jops.py는 작업 목록을 조회합니다.<br>코드를 읽는 일과 유료 외부 요청 실행은 다릅니다. |
 | <a id="layout18-table-32-row-4"></a> SDK·CLI 호환성 | 보조 코드의 호출 세대가 서로 다릅니다.<br>기본 앱과 분리해 보고, 현재 패키지/서비스 호환성과 계정 접근 권한 확인 없이 일괄 실행하지 않습니다. |
 
-
 <a id="semantic-failures-level-5"></a>
 
 ### LEVEL 5 · 증상별 확인점과 결과의 경계
 
-**상자 존재·응답 반환·PDF 생성은 서로 다른 기술적 성공 조건이며 임상적 타당성을 증명하지 않습니다.**
+상자 존재·응답 반환·PDF 생성은 서로 다른 기술적 성공 조건이며 임상적 타당성을 증명하지 않습니다.
 
 고정 경로·미분리 사용자·오류 문자열 출력·미처리 업로드 누락·resume 인자 공백을 실제 구현 한계로 유지합니다.
 
@@ -903,7 +860,6 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 | <a id="layout18-table-33-row-3"></a> API 오류가 PDF에 포함될 수 있음 | 예외가 메시지 문자열로 반환되어 그대로 보고서에 들어갈 수 있습니다.<br>정상 문장처럼 보이는 출력도 서비스 인증·연결·모델 접근 상태와 함께 확인합니다. |
 | <a id="layout18-table-33-row-4"></a> 공유 파일과 동시성 | input/temp.jpg·result/report.pdf가 고정되어 이전 결과를 덮어 씁니다.<br>요청별 이름·저장 공간·사용자별 분리·동시성 제어가 없는 프로토타입입니다. |
 | <a id="layout18-table-33-row-5"></a> 평가 범위 | 탐지 성공은 상자 ≥1,PDF는 생성 문서입니다.<br>그림 전체 이해·임상 진단·치료 효과·학습 자료 재사용 검증의 독립 성능을 보장하지 않습니다. |
-
 
 <!-- semantic-revision17:level-5:end -->
 
@@ -926,8 +882,6 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 
 <a id="-이-구성에서-하는-일"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 구현 목적
 
 그림 한 장을 업로드하면 YOLO가 객체를 찾았는지 확인하고, 그 여부와 분석 시각을 텍스트로 정리합니다. `app.py`는 이 요약을 바탕으로 GPT-4o-mini에 공감 어린 질문·코멘트를 요청한 뒤 입력 그림과 함께 PDF로 저장합니다.
@@ -941,8 +895,6 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 기본 앱, 데이터 생성, YOLO 학습, 텍스트 학습 자료 준비와 API 진입점을 한 묶음으로 읽는 구성입니다. 그림 분석 앱과 데이터를 만들고 학습을 요청하는 보조 코드는 각각 별도의 경로로 실행합니다.
 
 <a id="-주요-기능"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 기능
 
@@ -959,8 +911,6 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 <a name="flow"></a>
 
 <a id="-입력--처리--출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -990,8 +940,6 @@ flowchart LR
 <a name="files"></a>
 
 <a id="-실제-폴더와-모듈"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실제 폴더와 모듈
 
@@ -1024,10 +972,7 @@ flowchart LR
 | <a id="layout18-table-36-row-4"></a> `yolo_single_object_dataset/` | 별도 YOLO 학습 루프가 읽는 학습 자료 |
 | <a id="layout18-table-36-row-5"></a> `generated/` | 12개 패치와 예시 라벨을 생성하는 다른 학습 경로 |
 
-
 <a id="️-환경과-설정"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 환경과 설정
 
@@ -1041,14 +986,11 @@ flowchart LR
 | <a id="layout18-table-37-row-4"></a> 임시 그림·보고서 | `input/temp.jpg`, `result/report.pdf` | `TEMP_IMG_PATH`, `PDF_OUTPUT_PATH` |
 | <a id="layout18-table-37-row-5"></a> PDF 글꼴 | Windows 맑은고딕 파일 경로 | `app.py`의 `FONT_PATH` |
 
-
 `config.py`에는 `OPENAI_API_KEY`, `YOLO_MODEL_PATH`, `PDF_OUTPUT_PATH` 환경변수가 정의돼 있지만 기본 앱은 이 모듈을 가져오지 않고 자체 경로를 사용합니다. 환경변수 이름만 설정한 뒤 앱의 가중치·출력 경로도 바뀌었다고 생각하지 않도록 진입점의 값을 확인합니다.
 
 <a name="usage"></a>
 
 <a id="-실행과-사용-방법"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행과 사용 방법
 
@@ -1077,8 +1019,6 @@ python -m venv .venv
 
 <a id="-함께-보관한-학습-경로"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 함께 보관한 학습 경로
 
 | 경로 | 입력·처리·출력 | 해석할 때 주의할 점 |
@@ -1089,7 +1029,6 @@ python -m venv .venv
 | <a id="layout18-table-38-row-4"></a> [별도 학습 루프](../../train_yolo_dataset.py) | 이미지 512·batch16, 50 epoch 단위 목표 값을 30회 설정 | 검증 폴더가 없으면 학습 폴더를 복사. `resume_flag`는 계산하지만 학습 호출에 전달하지 않음 |
 | <a id="layout18-table-38-row-5"></a> [단일 그림 추론](../../train_result_check.py) | 지정한 가중치와 입력 한 장을 `conf=0.25`로 추론 | 앱의 0.05 임계값과 다르며 전체 시험 자료 성능이 아님 |
 
-
 텍스트 학습 보조는 [예시 문장 CSV 생성](../../finetune_samples.py) → [기존 prompt/completion JSONL 변환](../../csv_to_jsonl.py) 또는 [대화형 JSONL·CLI 요청](../../build_and_finetune.py)으로 나뉩니다. [fine_tuning.py](../../fine_tuning.py)는 파일 업로드와 미세조정 작업 생성을 요청하고, [list_finetuning_jops.py](../../list_finetuning_jops.py)는 작업 목록을 조회합니다.
 
 예시 문장 10개는 실제 상담 응답 데이터가 아니며, 이 파일들을 열거나 확인하는 것과 유료 외부 요청을 실행하는 것은 다릅니다. SDK·CLI 호출 세대가 다른 보조 코드를 한꺼번에 실행하지 않습니다.
@@ -1097,8 +1036,6 @@ python -m venv .venv
 <a name="results"></a>
 
 <a id="-결과-읽기"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 결과 읽기
 
@@ -1118,8 +1055,6 @@ python -m venv .venv
 
 <a id="️-알려진-제약과-문제-해결"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 제약과 문제 해결
 
 | 증상·제약 | 원인과 확인할 지점 |
@@ -1134,10 +1069,7 @@ python -m venv .venv
 | <a id="layout18-table-39-row-8"></a> 이전 대화나 그림이 질문에 반영되지 않음 | `ask_gpt()`는 입력 질문 한 건을 독립 요청으로 전달 |
 | <a id="layout18-table-39-row-9"></a> 학습이 이어진다고 표시되지만 재개가 불명확함 | `resume_flag`의 계산과 실제 `model.train()` 인자가 연결돼 있지 않음 |
 
-
 <a id="-구성과-변경-기록"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 구성과 변경 기록
 
@@ -1150,4 +1082,3 @@ python -m venv .venv
 [전체 구성과 변경 기록](../VERSIONS.md)
 
 </details>
-

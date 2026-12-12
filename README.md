@@ -1,20 +1,16 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="drawing-analysis-project"></a>
-<h1 align="center" id="project-title">Drawing Analysis Project</h1>
-<p align="center">그림 탐지 결과를 바탕으로 대화를 구성하고 PDF를 만듭니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Drawing-Analysis-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Drawing Analysis Project</h1>
+<p>그림 탐지 결과를 바탕으로 대화를 구성하고 PDF를 만듭니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Drawing-Analysis-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="그림-객체-탐지와-ai-분석-리포트"></a>
 <a name="yolo--gradio--대화형-메시지--pdf"></a>
 
 <a id="-drawing-analysis-project"></a>
-
-
-
 
 YOLO 탐지 결과를 GPT 대화와 그림 분석 PDF로 연결합니다.
 
@@ -42,8 +38,6 @@ YOLO 탐지 결과를 GPT 대화와 그림 분석 PDF로 연결합니다.
 
 <a id="-주요-개발-내용"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 구현 요약
 
 YOLO 그림 탐지, 텍스트 질문, PDF 기록을 연결하는 기본 앱입니다.
@@ -60,8 +54,6 @@ YOLO 그림 탐지, 텍스트 질문, PDF 기록을 연결하는 기본 앱입�
 
 <a id="-입력처리출력"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 입력·처리·출력
 
 | 구분 | 내용 |
@@ -75,8 +67,6 @@ YOLO 그림 탐지, 텍스트 질문, PDF 기록을 연결하는 기본 앱입�
 
 <a id="️-차수별-프로젝트-안내"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 전체 차수
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
@@ -87,11 +77,9 @@ YOLO 그림 탐지, 텍스트 질문, PDF 기록을 연결하는 기본 앱입�
 
 <a id="-프로젝트-소개"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 방법
 
-**YOLO 추론, 언어 모델 메시지 생성, PDF 출력을 하나의 Gradio 화면에서 연결합니다.**
+YOLO 추론, 언어 모델 메시지 생성, PDF 출력을 하나의 Gradio 화면에서 연결합니다.
 
 별도 스크립트에는 그림 데이터 준비와 YOLO 학습, JSONL 변환 및 미세조정 작업이 담겨 있습니다.
 
@@ -118,8 +106,6 @@ flowchart LR
 <a name="repository-structure"></a>
 
 <a id="-저장소-구성"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 저장소 구성
 
@@ -159,8 +145,6 @@ flowchart LR
 
 <a id="-주요-기술과-처리-흐름"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 주요 기술과 처리 흐름
 
 `app.py`는 OpenCV로 입력을 저장하고 Ultralytics YOLO를 호출합니다. 추론 설정은 `conf=0.05`, `imgsz=640`입니다. 언어 모델에는 탐지 성공·실패와 분석 시각을 담은 텍스트 요약을 전달합니다. 이 경로에서 원본 그림 자체나 상세 객체 좌표가 언어 모델로 전달되는 것은 아닙니다.
@@ -174,8 +158,6 @@ flowchart LR
 <a name="quick-start"></a>
 
 <a id="-빠른-시작"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 빠른 시작
 
@@ -200,8 +182,6 @@ python -m venv .venv
 <a name="data-settings"></a>
 
 <a id="-데이터-구성과-실험-설정"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 데이터 구성과 실험 설정
 
@@ -234,7 +214,6 @@ python -m venv .venv
 | <a id="layout18-table-6-row-9"></a> `train_result_check.py` | 지정된 가중치와 이미지 한 장으로 `conf=0.25` 추론 |
 | <a id="layout18-table-6-row-10"></a> `fastAPI.py` | `/gpt` POST 요청의 텍스트를 별도 모델 요청으로 전달 |
 
-
 위 생성 장수는 **코드의 목표 설정**입니다. `train_yolo_dataset.py`는 검증 폴더가 없으면 학습 폴더를 복사하고, `resume_flag`를 계산하지만 `model.train()` 인자로 전달하지 않습니다. 학습 재개 연결은 보완이 필요한 부분입니다.
 
 미세조정 파일들은 JSONL 형식과 SDK·CLI 호출 세대가 서로 다릅니다. 기본 앱 실행과 분리해 보관하며, 최신 서비스 호환성 확인 없이 일괄 실행하지 않습니다.
@@ -253,8 +232,6 @@ python -m venv .venv
 
 <a id="️-문제-해결"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 문제 해결
 
 | 증상 | 확인할 내용 |
@@ -272,8 +249,6 @@ python -m venv .venv
 
 <a id="-실행-경로"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실행 경로
 
 **저장소 최상위 폴더에서 실행합니다.**
@@ -281,8 +256,6 @@ python -m venv .venv
 모델·입력·학습 자료의 경로는 해당 폴더를 기준으로 한 상대 경로이며, 필요한 모델과 데이터는 실행 전에 준비합니다.
 
 <a id="️-자료-폴더와-차수별-변화"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 자료 폴더와 차수별 변화
 
@@ -292,15 +265,11 @@ python -m venv .venv
 
 <a id="-기본-앱과-학습-보조의-세부-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 기본 앱과 학습 보조의 세부 구성
 
 <a name="purpose"></a>
 
 <a id="-이-구성에서-하는-일"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 구현 목적
 
@@ -315,8 +284,6 @@ python -m venv .venv
 기본 앱, 데이터 생성, YOLO 학습, 텍스트 학습 자료 준비와 API 진입점을 한 묶음으로 읽는 구성입니다. 그림 분석 앱과 데이터를 만들고 학습을 요청하는 보조 코드는 각각 별도의 경로로 실행합니다.
 
 <a id="-주요-기능"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 기능
 
@@ -333,8 +300,6 @@ python -m venv .venv
 <a name="flow"></a>
 
 <a id="-입력--처리--출력"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -364,8 +329,6 @@ flowchart LR
 <a name="files"></a>
 
 <a id="-실제-폴더와-모듈"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실제 폴더와 모듈
 
@@ -398,10 +361,7 @@ flowchart LR
 | <a id="layout18-table-11-row-4"></a> `yolo_single_object_dataset/` | 별도 YOLO 학습 루프가 읽는 학습 자료 |
 | <a id="layout18-table-11-row-5"></a> `generated/` | 12개 패치와 예시 라벨을 생성하는 다른 학습 경로 |
 
-
 <a id="️-환경과-설정"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 환경과 설정
 
@@ -415,14 +375,11 @@ flowchart LR
 | <a id="layout18-table-12-row-4"></a> 임시 그림·보고서 | `input/temp.jpg`, `result/report.pdf` | `TEMP_IMG_PATH`, `PDF_OUTPUT_PATH` |
 | <a id="layout18-table-12-row-5"></a> PDF 글꼴 | Windows 맑은고딕 파일 경로 | `app.py`의 `FONT_PATH` |
 
-
 `config.py`에는 `OPENAI_API_KEY`, `YOLO_MODEL_PATH`, `PDF_OUTPUT_PATH` 환경변수가 정의돼 있지만 기본 앱은 이 모듈을 가져오지 않고 자체 경로를 사용합니다. 환경변수 이름만 설정한 뒤 앱의 가중치·출력 경로도 바뀌었다고 생각하지 않도록 진입점의 값을 확인합니다.
 
 <a name="usage"></a>
 
 <a id="-실행과-사용-방법"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행과 사용 방법
 
@@ -451,8 +408,6 @@ python -m venv .venv
 
 <a id="-함께-보관한-학습-경로-1"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 함께 보관한 학습 경로
 
 | 경로 | 입력·처리·출력 | 해석할 때 주의할 점 |
@@ -463,7 +418,6 @@ python -m venv .venv
 | <a id="layout18-table-13-row-4"></a> [별도 학습 루프](train_yolo_dataset.py) | 이미지 512·batch16, 50 epoch 단위 목표 값을 30회 설정 | 검증 폴더가 없으면 학습 폴더를 복사. `resume_flag`는 계산하지만 학습 호출에 전달하지 않음 |
 | <a id="layout18-table-13-row-5"></a> [단일 그림 추론](train_result_check.py) | 지정한 가중치와 입력 한 장을 `conf=0.25`로 추론 | 앱의 0.05 임계값과 다르며 전체 시험 자료 성능이 아님 |
 
-
 텍스트 학습 보조는 [예시 문장 CSV 생성](finetune_samples.py) → [기존 prompt/completion JSONL 변환](csv_to_jsonl.py) 또는 [대화형 JSONL·CLI 요청](build_and_finetune.py)으로 나뉩니다. [fine_tuning.py](fine_tuning.py)는 파일 업로드와 미세조정 작업 생성을 요청하고, [list_finetuning_jops.py](list_finetuning_jops.py)는 작업 목록을 조회합니다.
 
 예시 문장 10개는 실제 상담 응답 데이터가 아니며, 이 파일들을 열거나 확인하는 것과 유료 외부 요청을 실행하는 것은 다릅니다. SDK·CLI 호출 세대가 다른 보조 코드를 한꺼번에 실행하지 않습니다.
@@ -471,8 +425,6 @@ python -m venv .venv
 <a name="results"></a>
 
 <a id="-결과-읽기"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 결과 읽기
 
@@ -492,8 +444,6 @@ python -m venv .venv
 
 <a id="️-알려진-제약과-문제-해결"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 제약과 문제 해결
 
 | 증상·제약 | 원인과 확인할 지점 |
@@ -508,10 +458,7 @@ python -m venv .venv
 | <a id="layout18-table-14-row-8"></a> 이전 대화나 그림이 질문에 반영되지 않음 | `ask_gpt()`는 입력 질문 한 건을 독립 요청으로 전달 |
 | <a id="layout18-table-14-row-9"></a> 학습이 이어진다고 표시되지만 재개가 불명확함 | `resume_flag`의 계산과 실제 `model.train()` 인자가 연결돼 있지 않음 |
 
-
 <a id="-구성과-변경-기록"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 구성과 변경 기록
 
