@@ -2,6 +2,14 @@
 <a name="drawing-analysis-project"></a>
 <p><a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Drawing-Analysis-Project"><img alt="PUVKID" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/logo.svg" width="38" /></a></p>
 <h1 id="project-title">그림 분석과 대화 도구</h1>
+
+<!-- portfolio-doc-nav:start -->
+
+[한국어](README.md) · [English](en/README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Drawing-Analysis-Project&view=doc)
+
+**읽기 수준** · [1 입문](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [2 초급](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [3 중급](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [4 고급](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [5 전문가](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+
+<!-- portfolio-doc-nav:end -->
 <p>그림 탐지 결과를 바탕으로 대화를 구성하고 PDF를 만듭니다.</p>
 <p><a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Drawing-Analysis-Project">포트폴리오에서 보기 ↗</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Drawing-Analysis-Project&amp;view=rounds">전체 차수</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Drawing-Analysis-Project&amp;view=docs">문서</a> &nbsp;·&nbsp; <a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a></p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Drawing-Analysis-Project-dark.svg" /><img alt="그림 업로드 → 그림 속 객체 찾기 → 객체 기반 대화 → 분석 결과 PDF 저장" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Drawing-Analysis-Project-light.svg" width="540" /></picture></p>
