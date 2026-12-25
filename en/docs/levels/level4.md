@@ -8,6 +8,12 @@
 
 # Drawing Analysis · Level 4 — Advanced
 
+## Trace inference, requests and export
+
+The base revision documents an image size of 640 and a confidence threshold of 0.05 in the Gradio path. The standalone helper uses a confidence threshold of 0.25. Keep those configurations distinct when comparing box detections.
+
+Check local image handling, the outbound summary or question, and the report layout separately. The API entry point and data-preparation or training scripts have their own configurations and need separate verification.
+
 Trace which fields move from the detector into the prompt and which fields are written into the PDF.
 
 <div align="center">

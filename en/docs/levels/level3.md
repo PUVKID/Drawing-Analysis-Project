@@ -8,6 +8,13 @@
 
 # Drawing Analysis · Level 3 — Practitioner
 
+## Check the outputs with a test drawing
+
+1. Use a suitable test drawing that does not contain personal material, and check which app entry point you are using.
+2. Review the displayed input, detection summary and generated answer independently.
+3. Try the separate text-question path and observe what is included in that request.
+4. Open the PDF and compare its drawing and text with the visible output. Include a long answer and an example with missing detections when checking pagination and empty states. These are verification suggestions, not recorded pass results.
+
 **Use a non-identifying test drawing.**
 
 Check the detected objects, then compare the conversation with the exported PDF.

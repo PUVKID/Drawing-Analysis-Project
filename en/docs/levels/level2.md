@@ -8,6 +8,16 @@
 
 # Drawing Analysis · Level 2 — Explorer
 
+## Distinguish the two request paths
+
+| Path | Information used |
+| --- | --- |
+| Drawing analysis | Local YOLO processing uses the submitted image. The language-model request uses a detection-present or detection-absent summary and the analysis time. |
+| Text question | The separate request uses the question. It does not automatically carry the previous drawing analysis or conversation into the request. |
+| PDF export | The drawing, time, detection summary and generated response are combined into a record. |
+
+The displayed drawing is the original input. The base workflow does not draw new detection boxes on that image.
+
 The workflow links object detection, a GPT conversation and document generation.
 
 <div align="center">
