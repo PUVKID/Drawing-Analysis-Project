@@ -31,6 +31,8 @@
 
 ## 레벨 1 · 입문
 
+[English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-1)
+
 <!-- semantic-revision17:level-1:start -->
 
 <a id="semantic-appflow-level-1"></a>
@@ -219,6 +221,8 @@
 <a id="level-2---explorer"></a>
 
 ## 레벨 2 · 초급
+
+[English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-2)
 
 <!-- semantic-revision17:level-2:start -->
 
@@ -410,6 +414,8 @@ app.py의 analyze_and_suggest가 그림을 저장하고 YOLO를 호출합니다.
 <a id="level-3---practitioner"></a>
 
 ## 레벨 3 · 중급
+
+[English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-3)
 
 <!-- semantic-revision17:level-3:start -->
 
@@ -604,6 +610,8 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 
 ## 레벨 4 · 고급
 
+[English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-4)
+
 <!-- semantic-revision17:level-4:start -->
 
 <a id="semantic-appflow-level-4"></a>
@@ -796,6 +804,8 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 <a id="level-5---expert"></a>
 
 ## 레벨 5 · 전문가
+
+[English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-5)
 
 <!-- semantic-revision17:level-5:start -->
 

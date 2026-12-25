@@ -56,7 +56,7 @@ The base app connects YOLO drawing detection, text questions, and PDF records.
 - ask_gpt handles text conversation; build_pdf creates a PDF from the conversation result.
 - Separate scripts prepare training materials and train YOLO.
 
-**Materials:** [Base version (Korean source)](../docs/versions/stage-1.md) · [Complete history (Korean source)](../docs/VERSIONS.md)
+**Materials:** [Base version · English guide](docs/revisions/stage-1.md) · [한국어](../docs/versions/stage-1.md) · [Complete history (Korean source)](../docs/VERSIONS.md)
 
 <a name="preview"></a>
 
@@ -81,7 +81,7 @@ The base app connects YOLO drawing detection, text questions, and PDF records.
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
 | :--- | :--- | :--- |
-| **[Base version (Korean source)](../docs/versions/stage-1.md)** | The base configuration connects drawing detection, text conversation, and PDF output with data-generation and training helpers. | [Folder](../docs)<br>[Full comparison (Korean source)](../docs/VERSIONS.md) |
+| **[Base version · English guide](docs/revisions/stage-1.md) · [한국어](../docs/versions/stage-1.md)** | The base configuration connects drawing detection, text conversation, and PDF output with data-generation and training helpers. | [Folder](../docs)<br>[Full comparison (Korean source)](../docs/VERSIONS.md) |
 
 <a name="introduction"></a>
 
@@ -275,7 +275,7 @@ Model, input, and training-material paths are relative to that folder; prepare r
 
 | Material | Folder | Description and comparison or structure |
 | :---: | :--- | :--- |
-| **Base version** | [Material folder](../docs) | [Content (Korean source)](../docs/versions/stage-1.md)<br>[Comparison and structure (Korean source)](../docs/VERSIONS.md) |
+| **Base version** | [Material folder](../docs) | [English reading guide](docs/revisions/stage-1.md) · [Korean source](../docs/versions/stage-1.md)<br>[Comparison and structure (Korean source)](../docs/VERSIONS.md) |
 
 <a id="-기본-앱과-학습-보조의-세부-구성"></a>
 

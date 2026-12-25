@@ -13,3 +13,7 @@ Test missing detections, long answers, font coverage and page breaks.
 Distinguish user statements from model output in the exported record.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+
+## Source materials at this level
+
+- [Base version · Drawing detection, text and PDF](../revisions/stage-1.md#user-content-reading-level-5)

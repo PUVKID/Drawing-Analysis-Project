@@ -81,7 +81,7 @@ YOLO 그림 탐지, 텍스트 질문, PDF 기록을 연결하는 기본 앱입�
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
 | :---: | :--- | :---: |
-| **[기본](docs/versions/stage-1.md)** | 그림 탐지·텍스트 대화·PDF와 데이터 생성·학습 보조를 연결한 기본 구성입니다. | [폴더](docs)<br>[전체 비교](docs/VERSIONS.md) |
+| **[기본](docs/versions/stage-1.md)** · [English](en/docs/revisions/stage-1.md) | 그림 탐지·텍스트 대화·PDF와 데이터 생성·학습 보조를 연결한 기본 구성입니다. | [폴더](docs)<br>[전체 비교](docs/VERSIONS.md) |
 
 <a name="introduction"></a>
 

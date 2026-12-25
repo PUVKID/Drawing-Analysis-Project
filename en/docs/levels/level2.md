@@ -15,3 +15,7 @@ The workflow links object detection, a GPT conversation and document generation.
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
 
 </div>
+
+## Source materials at this level
+
+- [Base version · Drawing detection, text and PDF](../revisions/stage-1.md#user-content-reading-level-2)
