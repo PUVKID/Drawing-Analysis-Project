@@ -23,7 +23,7 @@
 | **[LEVEL 5 · Expert](#user-content-reading-level-5)** | 근거·프로토콜·한계 검토 |
 
 <details open>
-<summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
+<summary><strong>레벨 1 · 입문 — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
 
@@ -214,7 +214,7 @@
 </details>
 
 <details>
-<summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
+<summary><strong>레벨 2 · 초급 — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
 
@@ -407,7 +407,7 @@ app.py의 analyze_and_suggest가 그림을 저장하고 YOLO를 호출합니다.
 </details>
 
 <details>
-<summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
+<summary><strong>레벨 3 · 중급 — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
 
@@ -602,7 +602,7 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 </details>
 
 <details>
-<summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
+<summary><strong>레벨 4 · 고급 — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
 
@@ -797,7 +797,7 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 </details>
 
 <details>
-<summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
+<summary><strong>레벨 5 · 전문가 — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
 
