@@ -46,7 +46,7 @@ YOLO 탐지 결과를 GPT 대화와 그림 분석 PDF로 연결합니다.
 
 [핵심 구성](#input-processing-output)
 
-<a id="-주요-개발-내용"></a>
+<div id="-주요-개발-내용"></div>
 
 ## 구현 요약
 
@@ -60,9 +60,9 @@ YOLO 그림 탐지, 텍스트 질문, PDF 기록을 연결하는 기본 앱입�
 
 <a name="preview"></a>
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
-<a id="-입력처리출력"></a>
+<div id="-입력처리출력"></div>
 
 ## 입력·처리·출력
 
@@ -75,7 +75,7 @@ YOLO 그림 탐지, 텍스트 질문, PDF 기록을 연결하는 기본 앱입�
 
 ---
 
-<a id="️-차수별-프로젝트-안내"></a>
+<div id="️-차수별-프로젝트-안내"></div>
 
 ## 전체 차수
 
@@ -85,7 +85,7 @@ YOLO 그림 탐지, 텍스트 질문, PDF 기록을 연결하는 기본 앱입�
 
 <a name="introduction"></a>
 
-<a id="-프로젝트-소개"></a>
+<div id="-프로젝트-소개"></div>
 
 ## 연구 방법
 
@@ -113,9 +113,9 @@ flowchart LR
     E --> F[Gradio 다운로드]
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
-<a id="-저장소-구성"></a>
+<div id="-저장소-구성"></div>
 
 ## 저장소 구성
 
@@ -153,7 +153,7 @@ flowchart LR
 
 그림 분석의 같은 흐름을 다루지만, 여기서는 Python 실행 파일과 학습 보조 도구를, 대화 연구 저장소에서는 최종 논문과 노트북을 살펴볼 수 있습니다.
 
-<a id="-주요-기술과-처리-흐름"></a>
+<div id="-주요-기술과-처리-흐름"></div>
 
 ## 주요 기술과 처리 흐름
 
@@ -165,9 +165,9 @@ flowchart LR
 
 모델 요청 이름은 코드에 지정된 `gpt-4o-mini`이며 실제 서비스 접근 가능 여부는 실행 환경에 따라 확인해야 합니다.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
-<a id="-빠른-시작"></a>
+<div id="-빠른-시작"></div>
 
 ## 빠른 시작
 
@@ -189,9 +189,9 @@ python -m venv .venv
 
 `config.py`의 환경변수와 `app.py`의 자체 경로 설정은 각각 관리합니다. 실행할 진입점에 모델 가중치·입력 그림·폰트 경로를 설정하고 서비스 인증정보를 준비합니다.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
-<a id="-데이터-구성과-실험-설정"></a>
+<div id="-데이터-구성과-실험-설정"></div>
 
 ## 데이터 구성과 실험 설정
 
@@ -240,7 +240,7 @@ python -m venv .venv
 
 <a name="troubleshooting"></a>
 
-<a id="️-문제-해결"></a>
+<div id="️-문제-해결"></div>
 
 ## 문제 해결
 
@@ -257,7 +257,7 @@ python -m venv .venv
 
 그림 입력에서 리포트까지, 처리 단계를 연결하는 연구입니다.
 
-<a id="-실행-경로"></a>
+<div id="-실행-경로"></div>
 
 ## 실행 경로
 
@@ -265,7 +265,7 @@ python -m venv .venv
 
 모델·입력·학습 자료의 경로는 해당 폴더를 기준으로 한 상대 경로이며, 필요한 모델과 데이터는 실행 전에 준비합니다.
 
-<a id="️-자료-폴더와-차수별-변화"></a>
+<div id="️-자료-폴더와-차수별-변화"></div>
 
 ## 자료 폴더와 차수별 변화
 
@@ -273,13 +273,13 @@ python -m venv .venv
 | :---: | :---: | :---: |
 | **기본** | [자료 폴더](docs) | [내용](docs/versions/stage-1.md)<br>[비교·구성](docs/VERSIONS.md) |
 
-<a id="-기본-앱과-학습-보조의-세부-구성"></a>
+<div id="-기본-앱과-학습-보조의-세부-구성"></div>
 
 ## 기본 앱과 학습 보조의 세부 구성
 
 <a name="purpose"></a>
 
-<a id="-이-구성에서-하는-일"></a>
+<div id="-이-구성에서-하는-일"></div>
 
 ## 구현 목적
 
@@ -293,7 +293,7 @@ python -m venv .venv
 
 기본 앱, 데이터 생성, YOLO 학습, 텍스트 학습 자료 준비와 API 진입점을 한 묶음으로 읽는 구성입니다. 그림 분석 앱과 데이터를 만들고 학습을 요청하는 보조 코드는 각각 별도의 경로로 실행합니다.
 
-<a id="-주요-기능"></a>
+<div id="-주요-기능"></div>
 
 ## 기능
 
@@ -309,7 +309,7 @@ python -m venv .venv
 
 <a name="flow"></a>
 
-<a id="-입력--처리--출력"></a>
+<div id="-입력--처리--출력"></div>
 
 ## 입력·처리·출력
 
@@ -338,7 +338,7 @@ flowchart LR
 
 <a name="files"></a>
 
-<a id="-실제-폴더와-모듈"></a>
+<div id="-실제-폴더와-모듈"></div>
 
 ## 실제 폴더와 모듈
 
@@ -371,7 +371,7 @@ flowchart LR
 | <a id="layout18-table-11-row-4"></a> `yolo_single_object_dataset/` | 별도 YOLO 학습 루프가 읽는 학습 자료 |
 | <a id="layout18-table-11-row-5"></a> `generated/` | 12개 패치와 예시 라벨을 생성하는 다른 학습 경로 |
 
-<a id="️-환경과-설정"></a>
+<div id="️-환경과-설정"></div>
 
 ## 실행 환경과 설정
 
@@ -389,7 +389,7 @@ flowchart LR
 
 <a name="usage"></a>
 
-<a id="-실행과-사용-방법"></a>
+<div id="-실행과-사용-방법"></div>
 
 ## 실행과 사용 방법
 
@@ -414,9 +414,9 @@ python -m venv .venv
 
 `fastAPI.py`의 `/gpt`는 기본 Gradio 앱과 별도 진입점이며 코드의 SDK 호출 방식과 모델 이름도 다릅니다. 서버를 운영하거나 미세조정 요청을 제출하기 전 해당 파일의 패키지 호환성과 서비스 접근 권한을 확인합니다.
 
-<a name="training"></a>
+<div id="training"></div>
 
-<a id="-함께-보관한-학습-경로-1"></a>
+<div id="-함께-보관한-학습-경로-1"></div>
 
 ## 함께 보관한 학습 경로
 
@@ -434,7 +434,7 @@ python -m venv .venv
 
 <a name="results"></a>
 
-<a id="-결과-읽기"></a>
+<div id="-결과-읽기"></div>
 
 ## 결과 읽기
 
@@ -452,7 +452,7 @@ python -m venv .venv
 
 <a name="limits"></a>
 
-<a id="️-알려진-제약과-문제-해결"></a>
+<div id="️-알려진-제약과-문제-해결"></div>
 
 ## 제약과 문제 해결
 
@@ -468,7 +468,7 @@ python -m venv .venv
 | <a id="layout18-table-14-row-8"></a> 이전 대화나 그림이 질문에 반영되지 않음 | `ask_gpt()`는 입력 질문 한 건을 독립 요청으로 전달 |
 | <a id="layout18-table-14-row-9"></a> 학습이 이어진다고 표시되지만 재개가 불명확함 | `resume_flag`의 계산과 실제 `model.train()` 인자가 연결돼 있지 않음 |
 
-<a id="-구성과-변경-기록"></a>
+<div id="-구성과-변경-기록"></div>
 
 ## 구성과 변경 기록
 

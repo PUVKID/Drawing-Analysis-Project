@@ -60,7 +60,7 @@ The base app connects YOLO drawing detection, text questions, and PDF records.
 
 <a name="preview"></a>
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a id="-입력처리출력"></a>
 
@@ -113,7 +113,7 @@ flowchart LR
     E --> F[Gradio download]
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
 <a id="-저장소-구성"></a>
 
@@ -167,7 +167,7 @@ The result image is the original input drawing without newly drawn detection box
 
 The requested model name in code is `gpt-4o-mini`; check actual service access in the execution environment.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
 <a id="-빠른-시작"></a>
 
@@ -191,7 +191,7 @@ python -m venv .venv
 
 Environment variables in `config.py` and the app's own paths in `app.py` are managed separately. Configure weights, drawing input, and font paths for the entry point being run, and prepare service credentials.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
 <a id="-데이터-구성과-실험-설정"></a>
 
@@ -422,7 +422,7 @@ python -m venv .venv
 
 `/gpt` in `fastAPI.py` is a separate entry point from the base Gradio app; its SDK calls and model name also differ. Check the file's package compatibility and service permissions before operating a server or submitting fine-tuning requests.
 
-<a name="training"></a>
+<div id="training"></div>
 
 <a id="-함께-보관한-학습-경로-1"></a>
 
