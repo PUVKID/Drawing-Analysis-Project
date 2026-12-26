@@ -903,7 +903,7 @@ has_det 기반 성공 정의,0.05/640과 단일 검사 0.25, 텍스트-only 요�
 
 [프로젝트](../../README.md) · [전체 자료 안내](../REVISION_INDEX.md) · [구성과 변경 기록](../VERSIONS.md)
 
-<a name="purpose"></a>
+<div id="purpose"></div>
 
 <a id="-이-구성에서-하는-일"></a>
 
@@ -933,7 +933,7 @@ has_det 기반 성공 정의,0.05/640과 단일 검사 0.25, 텍스트-only 요�
 | **HTTP 진입점** | `/gpt` POST의 `message`를 모델 요청에 전달 | [fastAPI.py](../../fastAPI.py) |
 | **학습 보조** | 도형 이미지·YOLO 라벨 생성, 학습 및 JSONL·미세조정 요청 준비 | 아래 [학습 경로](#training) |
 
-<a name="flow"></a>
+<div id="flow"></div>
 
 <a id="-입력--처리--출력"></a>
 
@@ -962,7 +962,7 @@ flowchart LR
 
 결과 이미지에도 검출 상자를 새로 그리지 않고 입력 RGB 그림을 그대로 반환합니다.
 
-<a name="files"></a>
+<div id="files"></div>
 
 <a id="-실제-폴더와-모듈"></a>
 
@@ -1013,7 +1013,7 @@ flowchart LR
 
 `config.py`에는 `OPENAI_API_KEY`, `YOLO_MODEL_PATH`, `PDF_OUTPUT_PATH` 환경변수가 정의돼 있지만 기본 앱은 이 모듈을 가져오지 않고 자체 경로를 사용합니다. 환경변수 이름만 설정한 뒤 앱의 가중치·출력 경로도 바뀌었다고 생각하지 않도록 진입점의 값을 확인합니다.
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a id="-실행과-사용-방법"></a>
 
@@ -1040,7 +1040,7 @@ python -m venv .venv
 
 `fastAPI.py`의 `/gpt`는 기본 Gradio 앱과 별도 진입점이며 코드의 SDK 호출 방식과 모델 이름도 다릅니다. 서버를 운영하거나 미세조정 요청을 제출하기 전 해당 파일의 패키지 호환성과 서비스 접근 권한을 확인합니다.
 
-<a name="training"></a>
+<div id="training"></div>
 
 <a id="-함께-보관한-학습-경로"></a>
 
@@ -1058,7 +1058,7 @@ python -m venv .venv
 
 예시 문장 10개는 실제 상담 응답 데이터가 아니며, 이 파일들을 열거나 확인하는 것과 유료 외부 요청을 실행하는 것은 다릅니다. SDK·CLI 호출 세대가 다른 보조 코드를 한꺼번에 실행하지 않습니다.
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a id="-결과-읽기"></a>
 
@@ -1076,7 +1076,7 @@ python -m venv .venv
 
 관련 논문과 평가 노트북은 [미술치료 대화 프로젝트](https://github.com/PUVKID/Art-Therapy-Dialogue-Project)에서 구분해 확인할 수 있습니다.
 
-<a name="limits"></a>
+<div id="limits"></div>
 
 <a id="️-알려진-제약과-문제-해결"></a>
 
