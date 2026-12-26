@@ -10,6 +10,8 @@
 
 ## Distinguish the two request paths
 
+The drawing report PDF contains the submitted image, analysis time, whether the detector found a box, and the automatically generated message. The separate question sends the entered text to the API and displays the answer in its own field. The question and answer are not added to the drawing PDF.
+
 | Path | Information used |
 | --- | --- |
 | Drawing analysis | Local YOLO processing uses the submitted image. The language-model request uses a detection-present or detection-absent summary and the analysis time. |

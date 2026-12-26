@@ -53,7 +53,7 @@ Field: Computer vision and NLP › Connecting detection with language models ›
 The base app connects YOLO drawing detection, text questions, and PDF records.
 
 - analyze_and_suggest passes detections from an uploaded drawing into the analysis/suggestion workflow.
-- ask_gpt handles text conversation; build_pdf creates a PDF from the conversation result.
+- The drawing report PDF contains the submitted image, analysis time, whether the detector found a box, and the automatically generated message. The separate question sends the entered text to the API and displays the answer in its own field. The question and answer are not added to the drawing PDF.
 - Separate scripts prepare training materials and train YOLO.
 
 **Materials:** [Base version · English guide](docs/revisions/stage-1.md) · [한국어](../docs/versions/stage-1.md) · [Complete history (Korean source)](../docs/VERSIONS.md)

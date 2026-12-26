@@ -8,6 +8,8 @@
 
 ## LEVEL 1 · Beginner
 
+The drawing report PDF contains the submitted image, analysis time, whether the detector found a box, and the automatically generated message. The separate question sends the entered text to the API and displays the answer in its own field. The question and answer are not added to the drawing PDF.
+
 The app accepts one drawing, checks whether its detector produces a box, generates a response from a short text summary, and bundles the response with the submitted image in a PDF.
 
 [Same level in Korean](../../../docs/versions/stage-1.md#user-content-reading-level-1)

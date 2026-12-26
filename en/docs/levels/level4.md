@@ -10,6 +10,8 @@
 
 ## Trace inference, requests and export
 
+The drawing report PDF contains the submitted image, analysis time, whether the detector found a box, and the automatically generated message. The separate question sends the entered text to the API and displays the answer in its own field. The question and answer are not added to the drawing PDF.
+
 The base revision documents an image size of 640 and a confidence threshold of 0.05 in the Gradio path. The standalone helper uses a confidence threshold of 0.25. Keep those configurations distinct when comparing box detections.
 
 Check local image handling, the outbound summary or question, and the report layout separately. The API entry point and data-preparation or training scripts have their own configurations and need separate verification.

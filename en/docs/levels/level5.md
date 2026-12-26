@@ -10,6 +10,8 @@
 
 ## Keep detection and interpretation separate
 
+The drawing report PDF contains the submitted image, analysis time, whether the detector found a box, and the automatically generated message. The separate question sends the entered text to the API and displays the answer in its own field. The question and answer are not added to the drawing PDF.
+
 A positive summary records that at least one box was returned at the configured threshold. It does not validate the interpretation that a language model produces from the summary. Preserve the user's question, the detector observation and the generated text as separate types of evidence.
 
 The public source documents a prototype. It does not include a clinical evaluation, treatment outcome or independent detection benchmark for the complete app. PDF generation establishes that a document was produced, not that its interpretation is reliable.

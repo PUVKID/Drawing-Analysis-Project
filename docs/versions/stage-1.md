@@ -31,6 +31,8 @@
 
 ## 레벨 1 · 입문
 
+그림 분석 PDF에는 입력 그림, 분석 시각과 탐지 여부, 자동 생성 메시지가 들어갑니다. 오른쪽 질문에 입력한 텍스트는 별도 API 요청으로 전송되며 답변은 그 화면에만 표시됩니다. 이 질문과 답변은 그림 분석 PDF에 추가되지 않습니다.
+
 [English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-1)
 
 <!-- semantic-revision17:level-1:start -->

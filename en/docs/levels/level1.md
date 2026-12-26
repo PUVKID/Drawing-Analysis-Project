@@ -10,6 +10,8 @@
 
 ## Follow one drawing through the app
 
+The drawing report PDF contains the submitted image, analysis time, whether the detector found a box, and the automatically generated message. The separate question sends the entered text to the API and displays the answer in its own field. The question and answer are not added to the drawing PDF.
+
 The Gradio prototype displays an uploaded drawing, checks whether its detector finds a box, and uses a short text summary to generate a response. The PDF includes the drawing, the observation summary and the generated response.
 
 | Output | What it means |
