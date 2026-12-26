@@ -67,7 +67,7 @@
 
 | 조건·자료 | 의미와 확인 방법 |
 | :--- | :--- |
-| <a id="layout18-table-2-row-1"></a> 저장소 루트에서 실행 | Python 환경과 gradio·ultralytics·opencv-python·fpdf2·openai를 준비합니다.<br>실행 프로세스가 OPENAI_API_KEY를 읽을 수 있어야합니다. |
+| <a id="layout18-table-2-row-1"></a> 저장소 루트에서 실행 | Python 환경과 gradio·ultralytics·opencv-python·fpdf2·openai를 준비합니다.<br>실행 프로세스가 OPENAI_API_KEY를 읽을 수 있어야 합니다. |
 | <a id="layout18-table-2-row-2"></a> 가중치·작업·폰트 | app.py의 YOLO_MODEL_PATH·PROJECT_DIR·FONT_PATH를 실제 경로로 맞춥니다.<br>기본 가중치 위치는 drawing_yolo_run/v8_finetune/weights/last.pt이며 한글 폰트가 별도로 필요합니다. |
 | <a id="layout18-table-2-row-3"></a> 입력 수동·출력 자동 | input/은 먼저 준비해야 합니다.<br>업로드는 input/temp.jpg에 저장하고 result/는 코드가 생성해 result/report.pdf를 씁니다.<br>폴더 존재와 쓰기 권한을 확인합니다. |
 | <a id="layout18-table-2-row-4"></a> config.py와 앱 설정 | config.py에 환경 변수 설정이 있어도 기본 app.py는 그 모듈을 가져오지 않고 자체 경로를 씁니다.<br>환경 변수 이름만 바꾸면 모든 앱 경로가 바뀐다고 생각하지 않습니다. |
@@ -260,7 +260,7 @@
 
 | 조건·자료 | 의미와 확인 방법 |
 | :--- | :--- |
-| <a id="layout18-table-9-row-1"></a> 저장소 루트에서 실행 | Python 환경과 gradio·ultralytics·opencv-python·fpdf2·openai를 준비합니다.<br>실행 프로세스가 OPENAI_API_KEY를 읽을 수 있어야합니다. |
+| <a id="layout18-table-9-row-1"></a> 저장소 루트에서 실행 | Python 환경과 gradio·ultralytics·opencv-python·fpdf2·openai를 준비합니다.<br>실행 프로세스가 OPENAI_API_KEY를 읽을 수 있어야 합니다. |
 | <a id="layout18-table-9-row-2"></a> 가중치·작업·폰트 | app.py의 YOLO_MODEL_PATH·PROJECT_DIR·FONT_PATH를 실제 경로로 맞춥니다.<br>기본 가중치 위치는 drawing_yolo_run/v8_finetune/weights/last.pt이며 한글 폰트가 별도로 필요합니다. |
 | <a id="layout18-table-9-row-3"></a> 입력 수동·출력 자동 | input/은 먼저 준비해야 합니다.<br>업로드는 input/temp.jpg에 저장하고 result/는 코드가 생성해 result/report.pdf를 씁니다.<br>폴더 존재와 쓰기 권한을 확인합니다. |
 | <a id="layout18-table-9-row-4"></a> config.py와 앱 설정 | config.py에 환경 변수 설정이 있어도 기본 app.py는 그 모듈을 가져오지 않고 자체 경로를 씁니다.<br>환경 변수 이름만 바꾸면 모든 앱 경로가 바뀐다고 생각하지 않습니다. |
@@ -453,7 +453,7 @@ app.py 진입점에서 640/0.05를 확인하고 왼쪽 그림 분석의 세 출�
 
 | 조건·자료 | 의미와 확인 방법 |
 | :--- | :--- |
-| <a id="layout18-table-16-row-1"></a> 저장소 루트에서 실행 | Python 환경과 gradio·ultralytics·opencv-python·fpdf2·openai를 준비합니다.<br>실행 프로세스가 OPENAI_API_KEY를 읽을 수 있어야합니다. |
+| <a id="layout18-table-16-row-1"></a> 저장소 루트에서 실행 | Python 환경과 gradio·ultralytics·opencv-python·fpdf2·openai를 준비합니다.<br>실행 프로세스가 OPENAI_API_KEY를 읽을 수 있어야 합니다. |
 | <a id="layout18-table-16-row-2"></a> 가중치·작업·폰트 | app.py의 YOLO_MODEL_PATH·PROJECT_DIR·FONT_PATH를 실제 경로로 맞춥니다.<br>기본 가중치 위치는 drawing_yolo_run/v8_finetune/weights/last.pt이며 한글 폰트가 별도로 필요합니다. |
 | <a id="layout18-table-16-row-3"></a> 입력 수동·출력 자동 | input/은 먼저 준비해야 합니다.<br>업로드는 input/temp.jpg에 저장하고 result/는 코드가 생성해 result/report.pdf를 씁니다.<br>폴더 존재와 쓰기 권한을 확인합니다. |
 | <a id="layout18-table-16-row-4"></a> config.py와 앱 설정 | config.py에 환경 변수 설정이 있어도 기본 app.py는 그 모듈을 가져오지 않고 자체 경로를 씁니다.<br>환경 변수 이름만 바꾸면 모든 앱 경로가 바뀐다고 생각하지 않습니다. |
@@ -648,7 +648,7 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 
 | 조건·자료 | 의미와 확인 방법 |
 | :--- | :--- |
-| <a id="layout18-table-23-row-1"></a> 저장소 루트에서 실행 | Python 환경과 gradio·ultralytics·opencv-python·fpdf2·openai를 준비합니다.<br>실행 프로세스가 OPENAI_API_KEY를 읽을 수 있어야합니다. |
+| <a id="layout18-table-23-row-1"></a> 저장소 루트에서 실행 | Python 환경과 gradio·ultralytics·opencv-python·fpdf2·openai를 준비합니다.<br>실행 프로세스가 OPENAI_API_KEY를 읽을 수 있어야 합니다. |
 | <a id="layout18-table-23-row-2"></a> 가중치·작업·폰트 | app.py의 YOLO_MODEL_PATH·PROJECT_DIR·FONT_PATH를 실제 경로로 맞춥니다.<br>기본 가중치 위치는 drawing_yolo_run/v8_finetune/weights/last.pt이며 한글 폰트가 별도로 필요합니다. |
 | <a id="layout18-table-23-row-3"></a> 입력 수동·출력 자동 | input/은 먼저 준비해야 합니다.<br>업로드는 input/temp.jpg에 저장하고 result/는 코드가 생성해 result/report.pdf를 씁니다.<br>폴더 존재와 쓰기 권한을 확인합니다. |
 | <a id="layout18-table-23-row-4"></a> config.py와 앱 설정 | config.py에 환경 변수 설정이 있어도 기본 app.py는 그 모듈을 가져오지 않고 자체 경로를 씁니다.<br>환경 변수 이름만 바꾸면 모든 앱 경로가 바뀐다고 생각하지 않습니다. |
@@ -833,7 +833,7 @@ has_det 기반 성공 정의,0.05/640과 단일 검사 0.25, 텍스트-only 요�
 
 | 조건·자료 | 의미와 확인 방법 |
 | :--- | :--- |
-| <a id="layout18-table-30-row-1"></a> 저장소 루트에서 실행 | Python 환경과 gradio·ultralytics·opencv-python·fpdf2·openai를 준비합니다.<br>실행 프로세스가 OPENAI_API_KEY를 읽을 수 있어야합니다. |
+| <a id="layout18-table-30-row-1"></a> 저장소 루트에서 실행 | Python 환경과 gradio·ultralytics·opencv-python·fpdf2·openai를 준비합니다.<br>실행 프로세스가 OPENAI_API_KEY를 읽을 수 있어야 합니다. |
 | <a id="layout18-table-30-row-2"></a> 가중치·작업·폰트 | app.py의 YOLO_MODEL_PATH·PROJECT_DIR·FONT_PATH를 실제 경로로 맞춥니다.<br>기본 가중치 위치는 drawing_yolo_run/v8_finetune/weights/last.pt이며 한글 폰트가 별도로 필요합니다. |
 | <a id="layout18-table-30-row-3"></a> 입력 수동·출력 자동 | input/은 먼저 준비해야 합니다.<br>업로드는 input/temp.jpg에 저장하고 result/는 코드가 생성해 result/report.pdf를 씁니다.<br>폴더 존재와 쓰기 권한을 확인합니다. |
 | <a id="layout18-table-30-row-4"></a> config.py와 앱 설정 | config.py에 환경 변수 설정이 있어도 기본 app.py는 그 모듈을 가져오지 않고 자체 경로를 씁니다.<br>환경 변수 이름만 바꾸면 모든 앱 경로가 바뀐다고 생각하지 않습니다. |
