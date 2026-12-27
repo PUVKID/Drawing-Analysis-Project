@@ -33,7 +33,7 @@
 
 그림 분석 PDF에는 입력 그림, 분석 시각과 탐지 여부, 자동 생성 메시지가 들어갑니다. 오른쪽 질문에 입력한 텍스트는 별도 API 요청으로 전송되며 답변은 그 화면에만 표시됩니다. 이 질문과 답변은 그림 분석 PDF에 추가되지 않습니다.
 
-[English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-1)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-1.md#user-content-reading-level-1)
 
 <!-- semantic-revision17:level-1:start -->
 
@@ -224,7 +224,7 @@
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-2)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-1.md#user-content-reading-level-2)
 
 <!-- semantic-revision17:level-2:start -->
 
@@ -417,7 +417,7 @@ app.py의 analyze_and_suggest가 그림을 저장하고 YOLO를 호출합니다.
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-3)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-1.md#user-content-reading-level-3)
 
 <!-- semantic-revision17:level-3:start -->
 
@@ -612,7 +612,7 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-4)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-1.md#user-content-reading-level-4)
 
 <!-- semantic-revision17:level-4:start -->
 
@@ -807,7 +807,7 @@ SDK·CLI 호출 세대가 달라 설정과 비용을 먼저 확인해야 합니�
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-5)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-1.md#user-content-reading-level-5)
 
 <!-- semantic-revision17:level-5:start -->
 
