@@ -941,7 +941,7 @@ has_det 기반 성공 정의,0.05/640과 단일 검사 0.25, 텍스트-only 요�
 
 ## 입력·처리·출력
 
-![흐름도 · 그림 업로드 → 임시 JPEG 저장 → YOLO 추론 → 탐지 여부와 분석 시각 → 텍스트 메시지 생성 요청 → PDF 보고서 → 별도 텍스트 질문](../images/portfolio-flow/bb928d48b227f2b6.png)
+![흐름도 구성 요소: 그림 업로드, 임시 JPEG 저장, YOLO 추론, 탐지 여부와 분석 시각, 텍스트 메시지 생성 요청, PDF 보고서, 별도 텍스트 질문](../images/portfolio-flow/bb928d48b227f2b6.png)
 
 <details>
 <summary>Mermaid 원문</summary>

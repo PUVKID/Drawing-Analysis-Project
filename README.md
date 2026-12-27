@@ -102,7 +102,7 @@ YOLO 추론, 언어 모델 메시지 생성, PDF 출력을 하나의 Gradio 화�
 | **데이터 준비** | 그림 생성, 패치 분할, 학습 라벨 구성 스크립트 |
 | **학습 도구** | YOLO 학습과 JSONL·미세조정 보조 코드 |
 
-![흐름도 · 입력 그림 → YOLO 추론 → 탐지 여부와 시각 요약 → 언어 모델 메시지 → PDF 리포트 → Gradio 다운로드](docs/images/portfolio-flow/be8ed7d03418dcea.png)
+![흐름도 구성 요소: 입력 그림, YOLO 추론, 탐지 여부와 시각 요약, 언어 모델 메시지, PDF 리포트, Gradio 다운로드](docs/images/portfolio-flow/be8ed7d03418dcea.png)
 
 <details>
 <summary>Mermaid 원문</summary>
@@ -320,7 +320,7 @@ python -m venv .venv
 
 ## 입력·처리·출력
 
-![흐름도 · 그림 업로드 → 임시 JPEG 저장 → YOLO 추론 → 탐지 여부와 분석 시각 → 텍스트 메시지 생성 요청 → PDF 보고서 → 별도 텍스트 질문](docs/images/portfolio-flow/bb928d48b227f2b6.png)
+![흐름도 구성 요소: 그림 업로드, 임시 JPEG 저장, YOLO 추론, 탐지 여부와 분석 시각, 텍스트 메시지 생성 요청, PDF 보고서, 별도 텍스트 질문](docs/images/portfolio-flow/bb928d48b227f2b6.png)
 
 <details>
 <summary>Mermaid 원문</summary>
