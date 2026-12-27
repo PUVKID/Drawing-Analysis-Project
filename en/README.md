@@ -486,7 +486,7 @@ This Python configuration groups the base app and data-generation/training helpe
 
 ---
 
-[Project home (Korean source)](../README.md) · [All materials (Korean source)](../docs/REVISION_INDEX.md) · [Structure history (Korean source)](../docs/VERSIONS.md)
+[Project home (Korean source)](../README.md) · [All materials (Korean source)](../docs/REVISION_INDEX.md) · [English revision index](docs/REVISION_INDEX.md) · [Structure history (Korean source)](../docs/VERSIONS.md)
 
 [Complete structure and change history (Korean source)](../docs/VERSIONS.md)
 

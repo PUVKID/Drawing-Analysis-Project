@@ -476,7 +476,7 @@ python -m venv .venv
 
 ---
 
-[프로젝트 첫 화면](README.md) · [전체 자료 안내](docs/REVISION_INDEX.md) · [구성 기록](docs/VERSIONS.md)
+[프로젝트 첫 화면](README.md) · [전체 자료 안내](docs/REVISION_INDEX.md) · [English revision index](en/docs/REVISION_INDEX.md) · [구성 기록](docs/VERSIONS.md)
 
 [전체 구성과 변경 기록](docs/VERSIONS.md)
 
