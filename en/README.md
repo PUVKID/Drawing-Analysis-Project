@@ -102,6 +102,11 @@ Separate scripts cover drawing-data preparation, YOLO training, JSONL conversion
 | **Data preparation** | Drawing generation, patch splitting, and training-label scripts |
 | **Training tools** | YOLO training and JSONL/fine-tuning helper code |
 
+![Flow diagram · Input drawing → YOLO inference → Detection presence and time summary → Language-model message → PDF report → Gradio download](../docs/images/portfolio-flow/94cc70bdc40acaf9.png)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart LR
     A[Input drawing] --> B[YOLO inference]
@@ -112,6 +117,8 @@ flowchart LR
     D --> E
     E --> F[Gradio download]
 ```
+
+</details>
 
 <div id="repository-structure"></div>
 
@@ -319,6 +326,11 @@ The drawing-analysis app and the helpers that generate data or request training 
 
 ## Input, processing, and output
 
+![Flow diagram · Upload drawing → Save temporary JPEG → YOLO inference → Detection presence and analysis time → Request a generated text message → PDF report → Separate text question](../docs/images/portfolio-flow/a9f27247f370c07a.png)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart LR
     A[Upload drawing] --> B[Save temporary JPEG]
@@ -330,6 +342,8 @@ flowchart LR
     B --> F
     G[Separate text question] --> H[Independent text response]
 ```
+
+</details>
 
 | Input | Processing | Output and meaning |
 | :--- | :--- | :--- |
